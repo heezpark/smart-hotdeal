@@ -1,62 +1,62 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "week_title": "12월 2주차 오늘의 골드박스 & 시즌 특가",
   "items": [
     {
       "id": "deal-001",
       "category": "오늘의 골드박스",
-      "title": "코멧 순백 3겹 라벤더 바닐라 롤화장지",
-      "original_price": 44000,
-      "sale_price": 21990,
-      "discount_rate": 50,
+      "title": "곰곰 2026년산 햅쌀 소중한 우리쌀 상등급",
+      "original_price": 115500,
+      "sale_price": 66990,
+      "discount_rate": 42,
       "rating": 4.9,
       "review_count": 5580,
       "is_rocket": true,
-      "image_url": "https://image7.coupangcdn.com/image/retail/images/101541717288379-1e216573-e4d2-492f-af77-61c51d2f198b.jpg",
-      "ai_comment": "⏰ 오늘 하루만 열리는 골드박스 한정 타임특가! 정상가 대비 약 50% 할인된 실속 가격입니다.",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=261192458&itemId=7633145557&vendorItemId=74924265429&traceid=V0-143-5875e3f7a89a609b&pt=0&slot=1"
+      "image_url": "https://img2c.coupangcdn.com/image/retail/images/7199156280747958-a98eedba-5969-4c4a-abf0-febde51cc366.jpg",
+      "ai_comment": "⏰ 오늘 하루만 열리는 골드박스 한정 타임특가! 정상가 대비 약 42% 할인된 실속 가격입니다.",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=166996432&itemId=478240947&vendorItemId=4200250120&traceid=V0-143-4780f947d89830ac&pt=0&slot=1"
     },
     {
       "id": "deal-002",
       "category": "오늘의 골드박스",
-      "title": "베베숲 오리진 유아물티슈 캡형",
-      "original_price": 24400,
-      "sale_price": 13400,
-      "discount_rate": 45,
+      "title": "다우니 퍼퓸 쥬얼 에메랄드 브리즈 향기부스터",
+      "original_price": 58500,
+      "sale_price": 31600,
+      "discount_rate": 46,
       "rating": 4.9,
       "review_count": 6960,
       "is_rocket": true,
-      "image_url": "https://image1.coupangcdn.com/image/1025_amir_coupang_oct_80k/ca12/9b88a0325a006bc9b76a6d37ced4db41f68d8e9a785b938f18ec4e261202.jpg",
-      "ai_comment": "⏰ 오늘 하루만 열리는 골드박스 한정 타임특가! 정상가 대비 약 45% 할인된 실속 가격입니다.",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=7455919074&itemId=24108242235&vendorItemId=85984112985&traceid=V0-143-31420e7ffc684935&pt=0&slot=2"
+      "image_url": "https://image3.coupangcdn.com/image/retail/images/179849008416978-bc0d9511-501c-4463-8916-8eb40cc00b54.jpg",
+      "ai_comment": "⏰ 오늘 하루만 열리는 골드박스 한정 타임특가! 정상가 대비 약 46% 할인된 실속 가격입니다.",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=7119749377&itemId=26197039473&vendorItemId=3314558612&traceid=V0-143-066dbe0113bf7f33&pt=0&slot=2"
     },
     {
       "id": "deal-003",
       "category": "오늘의 골드박스",
-      "title": "불닭볶음면 140g",
-      "original_price": 18500,
-      "sale_price": 10000,
-      "discount_rate": 46,
+      "title": "코멧 니트릴장갑 화이트",
+      "original_price": 22400,
+      "sale_price": 12990,
+      "discount_rate": 42,
       "rating": 4.9,
       "review_count": 8340,
       "is_rocket": true,
-      "image_url": "https://img1c.coupangcdn.com/image/retail/images/344801897244744-1de94e9f-29e9-408c-9143-88bbc2a9998e.png",
-      "ai_comment": "⏰ 오늘 하루만 열리는 골드박스 한정 타임특가! 정상가 대비 약 46% 할인된 실속 가격입니다.",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=7460681274&itemId=20174063477&vendorItemId=84994381134&traceid=V0-143-a71cd91c5b97bbfa&pt=0&slot=4"
+      "image_url": "https://image14.coupangcdn.com/image/retail/images/2127345498583-91ce4dca-981e-4d47-ae77-e08bcd332a2b.jpg",
+      "ai_comment": "⏰ 오늘 하루만 열리는 골드박스 한정 타임특가! 정상가 대비 약 42% 할인된 실속 가격입니다.",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=5471859034&itemId=11438194662&vendorItemId=78713701327&traceid=V0-143-1921e79483ddc1ad&pt=0&slot=4"
     },
     {
       "id": "deal-004",
       "category": "오늘의 골드박스",
-      "title": "곰곰 백명란젓갈",
-      "original_price": 25800,
-      "sale_price": 13390,
-      "discount_rate": 48,
+      "title": "아이깨끗해 항균 폼 핸드솝 순 보송보송 파우더향",
+      "original_price": 27400,
+      "sale_price": 15050,
+      "discount_rate": 45,
       "rating": 4.9,
       "review_count": 9720,
       "is_rocket": true,
-      "image_url": "https://img5a.coupangcdn.com/image/retail/images/683478577949074-7ec546b8-aeb6-4bc3-840f-b1cb3990fbea.jpg",
-      "ai_comment": "⏰ 오늘 하루만 열리는 골드박스 한정 타임특가! 정상가 대비 약 48% 할인된 실속 가격입니다.",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=7297193823&itemId=6506392990&vendorItemId=73800690048&traceid=V0-143-baeac2c6df4f74e6&pt=0&slot=8"
+      "image_url": "https://image12.coupangcdn.com/image/retail/images/1010065041965310-ad4c8906-4bcc-44e9-b345-eaf7b7a40c45.jpg",
+      "ai_comment": "⏰ 오늘 하루만 열리는 골드박스 한정 타임특가! 정상가 대비 약 45% 할인된 실속 가격입니다.",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=7677840315&itemId=21122013963&vendorItemId=74925212126&traceid=V0-143-3b763814bfa5230f&pt=0&slot=5"
     },
     {
       "id": "deal-005",
@@ -68,23 +68,23 @@
       "rating": 4.9,
       "review_count": 11100,
       "is_rocket": true,
-      "image_url": "https://ads-partners.coupang.com/image1/dL_7K8HSJjmyQPzgdFuExGSO2wRRo5wDxauJGz-_7HTSfXK_XUubMkxxARhj04GGSzHOzyo01W8FYBfpoqG8SE-Gm7CWjvxA2z3nd1_KqppW4Bgwb4bmProLYlfKB-NwvcOVsPyymipwe9pmIukiWZ-gqlZHe1qFJKz4vxKu8b06SmMTBEc9TkohLaqB_WGIAO-w0I7GJOtjLsaLJSkArlEvJxN-wBmx3VeUgTZEX7PzM9Uu37661ELt51yBoyZNCNq_g2oVLOZWsN2H57sPZVsHkhUh0EKPUI5PDXyh_oudF9KQh-WVYyep-ExawCqFRDOIJuzU-_YdVpQxjal2lwq_D7jLhTkBLkXPfxjtLtyyrWrDdYIvZYLGIMkzG9appuFYN_TAj4zK0Z4qi0AprQTRECMG2SqTvH9-kKcLuohoojC-9O1TxPoJoINM5hr8Vakmc55l4F56pnyT_paD-3BcSlvUokTv-krFt6BgrUAj38taXe3tHG7j5fcMkJ9X7tErWInXG78NSZ3wC-OBs_k=",
+      "image_url": "https://ads-partners.coupang.com/image1/dyPZRlX2L7Y9_qQQd0P5X1-3FBmH68XidH4yZX7J3n1m0P_k8n0XxYhLcwueROyB1S3rqdh4QgDt5u2sPKDLI4HU2eApcNgVZ6JoUMOGBvnpwwbJZGPARbzlvqkV7W1q1U6Ht2AxFB6Dxf8Xx-nC52OPYyqW9fpxRFIRWcUpKjm62xF838qiFT8ghQHcyeChSmxsbbW-BQaeJReEhv2oFwW7J-Qt8e48-amUYNb-aj1qRgElHsoQzvsMMivnWK0qfUczZkM1DcpaS252KEhxKoVByTS0Ta_BM_I-mGGUKTFQ47BSlAsXSJjZ6GPHFICfNXIAvuPgNExCjiAbDfv2k0zXU51iw8f-t8zzL_GHw5Llw4O0n4mVfNytnN_itkw60Cka3HhK8SaBE3jsu9vJln8refvRfadPIedUxmzrpnacZ3m9OD2X4b8L1Sp3dVnMRsaiOyiMU1WRxkQzW9RcS3ZwGua429URqnAuUGpbhE7YgFXiQcSA0Jj7f-KXsmlHvgwqTsXzfXiWzw9nAe3x3nnV",
       "ai_comment": "🔥 요즘 검색량 급상승 중인 겨울 가습기 베스트! 로켓배송으로 빠르고 저렴하게 받아보세요.",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=324788226&itemId=3801974770&vendorItemId=86953840553&traceid=V0-153-3edcd694e7edecd4&requestid=20261209080037797222684621&token=31850C%7CMIXED&pt=0&slot=3"
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=324788226&itemId=3801974770&vendorItemId=86953840553&traceid=V0-153-3edcd694e7edecd4&requestid=20261210080039419082109618&token=31850C%7CMIXED&pt=0&slot=3"
     },
     {
       "id": "deal-006",
       "category": "시즌·인기 특가",
-      "title": "HanilMedical 탄소열선 고급 전기요 HL-D205(25)",
-      "original_price": 45700,
-      "sale_price": 27900,
-      "discount_rate": 39,
+      "title": "[27년형 신상품] 한일의료기 탄소열선 프리미엄 전기요 그레이 민들레 더블 2인용,싱글 1인용",
+      "original_price": 57900,
+      "sale_price": 35890,
+      "discount_rate": 38,
       "rating": 4.9,
       "review_count": 12480,
       "is_rocket": true,
-      "image_url": "https://ads-partners.coupang.com/image1/Jgdb0JsxxmJhSmRdJup6fZ4tQqpBIIXp3QS8_6IdXac3LRrxwH5t0vgg9kBqA6IG3XXFYswKA3SabNr7BkKlvRcru2FnVcozUXBYqBL1Ohmz4CYEcDgpEBnqs_1Umd88nuaWii0gQTcobgiljC8z669_Sxnp9ZETrh8ORy7Ds7HFNZ9snGWbQ66J2-J8hBOix9EnDzww-wv1Gf69dBFNfHSzAO6QLkdQYOnrZ9rtY3a9yEqbtvRcJK4N77PjMCScaIL5MBtmPECx5F6qMNAQME0iX0Ybk6kdQaYI5zXDVSa-HYZV5d31az0xWSverMpUEU0ZD2Wz-6NHEoLRa2_IJ1ZkaAEWNrkpZy-I_wVk2EwkRbaUa0Y39CIYXHnpKUZTV7MPne8FgBqTNLbwxoZe1K-UH3zjhOO7rwDTXHhsAmefu1Yv_xRVYEVuhTY9JchEYdw0q0aJRLWF8nf7DVEJh9SrMX-ZZ8NZTsJqqiWVkqOjNRA_oRxKWtGytD03NR0juuvP2QwY4NGVvkx4gVs_iy75tae1bSJ4tD2gibBsSonWbm0omU979cwUE3coeFgi5OkNMj2HQq--6bngFroL0g==",
+      "image_url": "https://ads-partners.coupang.com/image1/9SouMonwJrisvw_-9WUmWNysDJgQ6cdFZuuJTV4wf_w18Uj-fP-Pcr754S7ajV9iEz0rF4P2Qt_8TLYBeCDTGGAJKNffcULAvnI_adUkoFatXkd9yDJRRuMLz_8y0BYMzSIwsy1aiEqYTinl_ufiz3RMGPx-b3jG4qzFtgGvcJemIz7wKFjUOVgwmPDZC4nP-kd1z4WebPRQ9y5chKgs4HNLANy4x8gzXXaNv9F18taHs0e8SoOQ7UOfT1amgZqu0XTLcLe95-HOxeXnMGxc5ns8eYIu0t2rK6v5si1rBZsrt7nGrd_K9Xow1kC5cDZyc5hOHdJVi1HoJFcJNdr4oFD7j1uKMucJUy04WsvBe6D2NThBYm9nkygeOETt9SWPTblidsCvOVUsgJNIBjHleN57betGyMbhgp9_s7SRP8pFtxhttohasw3JqSxkBKehmFzLWGSaTv5OOZQmxMAOKUPMpH5gL-vfuFvHhYwEWRrI0j6Dr4WLGSb9MDOSPMO4o_kKBNViRujjbIvxxnZa3e8MNqkCab8TXrW2qIGa0A_Ct7pcizbF-97pV2G1-0ycgNW0aNfPcTKHM1t24qZFy_2Hj9pkclg01VFW3_vwIA==",
       "ai_comment": "🔥 요즘 검색량 급상승 중인 온열 전기요 베스트! 로켓배송으로 빠르고 저렴하게 받아보세요.",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9150828084&itemId=23742803694&vendorItemId=70964612078&traceid=V0-153-f97adfce32a80899&requestid=20261209080038187249787469&token=31850C%7CMIXED&pt=0&slot=6"
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9734718643&itemId=29132418041&vendorItemId=96056382701&traceid=V0-153-9af64ac55af7486d&requestid=20261210080039755200098760&token=31850C%7CMIXED&pt=0&slot=5"
     },
     {
       "id": "deal-007",
@@ -96,37 +96,37 @@
       "rating": 4.9,
       "review_count": 13860,
       "is_rocket": true,
-      "image_url": "https://ads-partners.coupang.com/image1/4YuEbGnIxrSkX4D24eugA9t_JzbzjaCY9X5ci_THR_IWlBF7M4tmC8aMpCMRl2Ds_9E4ufIen1gUy8wuXbF_cKn98_VcWjh1Nb7X8J7CcAT3gZArkxXKd24ZEnVLBhFX8xWMY69eqrnz5upOivmLEzfhqcAW7Dz7BGaB3LJ711Bzd2rdWoOsByF_OqfSAeH4kWC7Sheu1v4CwPybbClGsHtehEgY3VySmhi2Wn5S811gy0KGlzLU-1w2HOi46dHQVZ9QoN_z6nrahgablJ8zU4aUw3pzU-7beJ5SlW8AZT9xxuKgnJvpX3UWkImpv9mSVQXxU9WSaj0XdRYPOaKd-TtKl5qCipfVMq_jOvuM5QUUasdao0I6LPZpEyhs9IY2nvJ6lEQZ96WNA-1nkhS0Lq9034NmyCo5NeVItgmF6ALdZ7cIIOXL7mBNfE3GcPpaJQpepHJtcIrjEaPb-XMNbWj-9M5DsjUcL8KtmI4RmZJ2rLI45NVDROpaK75M6Yg3TdkVrld9KiHB31CGTskqCRgJ-662gOeEU8D3STaXpqZZqjVYYOEDU99UUEVErwzcoEozBBvI5ZHuRN9OXw==",
+      "image_url": "https://ads-partners.coupang.com/image1/UNDLrubxWRqH2GOMUL3BhPdMSJiUAhbo4HDTlOgZJ_Y9Sr7Sv7ZmwxaXcvpNo90KsWxBjgNb2mH2imiHMZO71JZEXu9NCLfyZ6n6crdTEkcwoe3kax3mQWjZrAZeWfQQoLJ1D5_-WZSoDX3ESZXmGd2qPFjAfRUp5CeoNRJCtpviSVjsvxtpicdfrv4zdz8XmbaTOrm6PDFSiuVOoKfA0bLQw6F5jcTenOzXsVFtujiyLy_zHQtWsM2z-agl-x4k9jEIOsUxaqjX6Wcm3YXfLji8jwr4TdeRKIn72iV8UXHrW7uOhcJELNTJevcb5qrBb2WszbH4WHjbw5bWAokUI5uMCeWCM28STHjJ7tqGffBKxHbdV121IFoKy_6uOlgNtYvf-oEa4vuKNiLyCLTovU_BZiKBmmM69K4vaeUDqGNnpTSBqbfRfNYrhe-aQ5Tq0OTqlmBloHWcX-QMs8CZ5kmUDM9k2fp4MUcF7ewFnqG77f70qzIcqR5V7AvoX-osEPpC8A7DCiMik_O856m42W0=",
       "ai_comment": "🔥 요즘 검색량 급상승 중인 대용량 핫팩 베스트! 로켓배송으로 빠르고 저렴하게 받아보세요.",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=7217658918&itemId=23696778220&vendorItemId=90721872474&traceid=V0-153-5c95ad40cf55bd35&requestid=20261209080038577255293939&token=31850C%7CMIXED&pt=0&slot=5"
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=7217658918&itemId=23696778220&vendorItemId=90721872474&traceid=V0-153-5c95ad40cf55bd35&requestid=20261210080040112253532114&token=31850C%7CMIXED&pt=0&slot=6"
     },
     {
       "id": "deal-008",
       "category": "시즌·인기 특가",
-      "title": "RUMOOR 맥세이프 보조배터리 10000mAh 무선 보조배터리 고속충전 PD QC3.0 C타입",
-      "original_price": 30600,
-      "sale_price": 19900,
-      "discount_rate": 35,
+      "title": "아이시(isee)맥세이프 준고체 보조배터리 10000mAh CCC 인증 3in1 냉각 15W 무선충전 22.5W 고속충전 애플워치 갤럭시워치 브리즈X, 블랙(갤럭시워치), 갤럭시 워치",
+      "original_price": 66100,
+      "sale_price": 40300,
+      "discount_rate": 39,
       "rating": 4.9,
       "review_count": 15240,
       "is_rocket": true,
-      "image_url": "https://ads-partners.coupang.com/image1/RDaG7Ofxn-MscSsIRHqdyNMqrxgchbOTsK9aJQeJI3as82L1kEPm9pRZfENc_ysW2sHWgbyxPrVNm2Ga63dKOecZLtpAPwYHMCFMB6s9pFirx4-yID_aFAtZFS51ZdBKBLmXgGJhOoF3kjpyqBvNkxfT-Xb6BH0l1qv4kXuU8Oh4fJa3SaF6lF9x1TRhaMKrvqal9nagmn9e_VhfwF7iwbGc-oGK5qrLuya2wtDSc1rgTtvXc0iCa55k7BnrrF0ymbyiSdbL2BEaYBg9rDyXaKTmz5Ls9Mk_azvMRbeNVQvOwlmW5OaUNJzB1bjMY4eRBgROP8sIFH7ZkYQcZpXzjwur-qNNW6dobtVgag45r5Xq4KWu3VifDZag8YZm_EC7quTiDQsnM0FW2WNYHDyQDUBYo_RpfOHqwZnS1keltARAesd9c7sasdtfoa-O-JrepVkwPz-cZ4n0FLjfqi38FqfyAzvUO2g29X9xRnQ46d5HZ1e2OWeZD45Su7gF2amisPGaJkUtwLCkYjQ4x6hGy-w5ZN8m3ySoTARECI1R5QykTCw=",
+      "image_url": "https://ads-partners.coupang.com/image1/vkffokQDhzq-KfdmvudgwMb1HXStWa31xjlEtn_At669ge4UcISOMci0687bGweOf3K9fFeiXbAjzTp00j0zeFujRY2o23pionmZv_z3cZr8ZuK1fh7Brt4GJ1s39krg7-ltUwXuKX3VKXYh1tXTUzDAPhhcgIELpQvumVOZ-zliJe-9oOnDQQ5CNPK5xwr1jNHsjzjdklOphrzOGHqHtd4OfHOvsOHXirvy-PzXK5obAlAES0Q-JQVipfJSNzP7rptrXpG6rOv8biv4dezu0my5iOh9iwV9E_58kh1hQkjcRIvpJT1ANQE05VElMWZRlg4iguKYZ3zy3FIqYHah9ZfOXmHVtH-jSTZLr0BFGACOfyqWiGp9dSA99XFDFNGudeuKIhfC7Fb0VjDO2EUvq77WO4SFbyR9YyVfH7-KtdEEBmyByq3qUP54adwoU-8OP8CKC4FHrt6v1_u74HbEvftijxHza-NDaCiSRCVd4cSuuafu4e1yRcB4VFaotOOzhkJjZpos4H-ZGE-XDEZjJ1yxp8Oz",
       "ai_comment": "🔥 요즘 검색량 급상승 중인 고속 보조배터리 베스트! 로켓배송으로 빠르고 저렴하게 받아보세요.",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8814785845&itemId=29294132279&vendorItemId=96210106494&traceid=V0-153-b7ae6a6c26c5eada&requestid=20261209080039038042544456&token=31850C%7CMIXED&pt=0&slot=5"
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9344808736&itemId=27716708018&vendorItemId=95408673315&traceid=V0-153-a8c65daa73223024&clickBeacon=5adaba40-f424-11f1-829e-a9be34e59c1c%7E3&requestid=20261210080040476178642311&token=31850C%7CMIXED&pt=1&slot=1"
     },
     {
       "id": "deal-009",
       "category": "생활·육아·펫",
-      "title": "리벤스 스페셜 민트 유아물티슈 캡형",
-      "original_price": 14000,
-      "sale_price": 7120,
+      "title": "코멧 오리지널 유아용 아기물티슈 캡형",
+      "original_price": 21400,
+      "sale_price": 10890,
       "discount_rate": 49,
       "rating": 4.9,
       "review_count": 16620,
       "is_rocket": true,
-      "image_url": "https://img3a.coupangcdn.com/image/retail/images/57981005599190-5c554438-02cf-4676-adf1-2918762f1c76.png",
+      "image_url": "https://image10.coupangcdn.com/image/retail/images/44344613265746-312dd5ae-8844-4536-80c8-4110a24dd8c8.jpg",
       "ai_comment": "🛒 매일 쓰는 생활 필수 소모품, 1개당 단가 최저 수준(49% 할인가)으로 엄선했습니다.",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8466035436&itemId=24495587357&vendorItemId=91508759715&traceid=V0-113-8a7557ea3fee4f11&pt=0&slot=3"
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=188227098&itemId=537550763&vendorItemId=4403776090&traceid=V0-113-91fd29a018dd6edb&pt=0&slot=1"
     },
     {
       "id": "deal-010",
@@ -138,9 +138,9 @@
       "rating": 4.9,
       "review_count": 18000,
       "is_rocket": true,
-      "image_url": "https://image1.coupangcdn.com/image/retail/images/2025/04/08/10/9/fa263e0e-27b9-49c3-97b3-59c8e98673d6.jpg",
+      "image_url": "https://img1c.coupangcdn.com/image/retail/images/2025/04/08/10/9/fa263e0e-27b9-49c3-97b3-59c8e98673d6.jpg",
       "ai_comment": "🛒 매일 쓰는 생활 필수 소모품, 1개당 단가 최저 수준(37% 할인가)으로 엄선했습니다.",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8702605046&itemId=25272272764&vendorItemId=92267985864&traceid=V0-113-ee347b97eee0fd3b&pt=0&slot=10"
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8702605046&itemId=25272272764&vendorItemId=92267985864&traceid=V0-113-ee347b97eee0fd3b&pt=0&slot=9"
     },
     {
       "id": "deal-011",
@@ -152,7 +152,7 @@
       "rating": 4.9,
       "review_count": 19380,
       "is_rocket": true,
-      "image_url": "https://image6.coupangcdn.com/image/retail/images/337280602122349-df246567-ad42-4aa6-b31b-5f3018a51bf5.jpg",
+      "image_url": "https://img4a.coupangcdn.com/image/retail/images/337280602122349-df246567-ad42-4aa6-b31b-5f3018a51bf5.jpg",
       "ai_comment": "👶 실구매자 평점 4.8+ 검증된 국민 육아 필수템! 부담 없는 특가로 쟁여두기 좋습니다.",
       "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9535412530&itemId=28439694546&vendorItemId=95390486098&traceid=V0-113-b6e318658ae7e857&pt=0&slot=5"
     },
@@ -166,7 +166,7 @@
       "rating": 4.9,
       "review_count": 20760,
       "is_rocket": true,
-      "image_url": "https://image6.coupangcdn.com/image/vendor_inventory/image_audit/stage/manual/797479006696650-4e21e4f5-bcd3-4dc6-a570-92c4a84c0f09_1750916156712.png",
+      "image_url": "https://image2.coupangcdn.com/image/vendor_inventory/image_audit/stage/manual/797479006696650-4e21e4f5-bcd3-4dc6-a570-92c4a84c0f09_1750916156712.png",
       "ai_comment": "🐾 다둥이 가정·집사님들 재구매율 최상위! 5,200원대 가성비 최저가 소모품입니다.",
       "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8728996007&itemId=25335924473&vendorItemId=92330661981&traceid=V0-113-f4451cf2884b62b6&pt=0&slot=4"
     }
