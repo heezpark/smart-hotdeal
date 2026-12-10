@@ -615,11 +615,7 @@ def update_weekly_deals(ci_mode: bool = False) -> bool:
         except Exception as e:
             print(f"  ⚠️ 배포 중 오류: {e}")
 
-    msg = (
-        f"⚡️ [스마트 핫딜] 오늘의 골드박스 & 시즌 특가 업데이트 완료\n"
-        f"• 사이트 주소: {live_url}"
-    )
-    notify_telegram(msg)
+    # 공개 채널(@smart_hotdeal_kr)에 1건 다이제스트 발행 (개인 스토미 봇 중복 알림 생략)
     publish_to_public_channel(collected_items, live_url, payload["updated_at_display"])
     print(f"\n🎉 [완료] 총 {len(collected_items)}개 정직한 단가 기반 상품 업데이트 완료!")
     return True
