@@ -351,8 +351,26 @@ def notify_telegram(msg: str) -> None:
         print(f"  ⚠️ 텔레그램 발송 생략: {e}")
 
 
+def format_clean_title(raw_title: str, max_len: int = 26) -> str:
+    """앞쪽 [접두어] 홍보 문구를 제거하고, 단어 경계 기준으로 자연스럽게 축약합니다."""
+    cleaned = re.sub(r"^(?:\[[^\]]+\]\s*)+", "", raw_title.strip()).strip()
+    if len(cleaned) <= max_len:
+        return cleaned
+    words = cleaned.split()
+    acc = ""
+    for w in words:
+        candidate = f"{acc} {w}".strip() if acc else w
+        if len(candidate) <= max_len:
+            acc = candidate
+        else:
+            break
+    if not acc:
+        acc = cleaned[:max_len]
+    return acc + "…"
+
+
 def publish_to_public_channel(items: list[dict], live_url: str, display_time: str) -> None:
-    """공개 채널(@smart_hotdeal_kr)로 12개 전체 특가 다이제스트 1건을 통합 발행합니다.
+    """공개 채널(@smart_hotdeal_kr)로 최종 모바일 최적화 다이제스트 1건을 통합 발행합니다.
     (4,096자 한도 안전장치: HTML 길이 3,800자 초과 시 카테고리 단위로 자동 분할 발송)
     """
     bot_token = (os.getenv("TELEGRAM_BOT_TOKEN") or os.getenv("R2_BOT_TOKEN") or "").strip()
@@ -361,36 +379,48 @@ def publish_to_public_channel(items: list[dict], live_url: str, display_time: st
         return
 
     category_order = [
-        ("오늘의 골드박스", "🎁 <b>오늘의 골드박스</b>"),
-        ("시즌·인기 특가", "🔥 <b>시즌·인기 특가</b>"),
-        ("생활·육아·펫", "🛒 <b>생활·육아·펫 베스트</b>"),
+        ("오늘의 골드박스", "골드박스", "▍<b>오늘의 골드박스</b>"),
+        ("시즌·인기 특가", "시즌", "▍<b>시즌·인기 특가</b>"),
+        ("생활·육아·펫", "생활", "▍<b>생활·육아·펫</b>"),
     ]
 
-    header = f"⚡️ <b>[스마트 핫딜] {display_time} 오늘의 특가 ({len(items)}종)</b>\n"
+    all_rocket = all(bool(i.get("is_rocket")) for i in items)
+    min_price = min(int(i.get("sale_price", 0)) for i in items if int(i.get("sale_price", 0)) > 0)
+
+    count_parts = []
+    for cat_key, short_name, _ in category_order:
+        cnt = sum(1 for i in items if i.get("category") == cat_key)
+        if cnt:
+            count_parts.append(f"{short_name} {cnt}")
+
+    summary_line = f"{' · '.join(count_parts)}  |  최저 {min_price:,}원부터"
+    header = f"⚡️ <b>스마트핫딜 · {display_time}</b>\n{summary_line}\n"
+
+    rocket_footer = "전 상품 로켓배송 · " if all_rocket else ""
     footer = (
-        f"\n🌐 <a href=\"{live_url}\">전체 {len(items)}종 한눈에 보기 (스마트 핫딜)</a>\n"
-        f"<i>※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</i>"
+        f"\n\n🌐 <a href=\"{live_url}\">카테고리별 전체 보기 (스마트 핫딜)</a>\n\n"
+        f"<i>{rocket_footer}※ 쿠팡 파트너스 활동으로 일정액의 수수료를 받습니다.</i>"
     )
 
     sections = []
-    for cat_key, cat_header in category_order:
+    for cat_key, _, cat_header in category_order:
         cat_items = [i for i in items if i.get("category") == cat_key]
         if not cat_items:
             continue
         lines = [f"\n{cat_header}"]
         for item in cat_items:
-            raw_title = item.get("title", "").strip()
-            short_title = raw_title if len(raw_title) <= 34 else raw_title[:33] + "…"
-            title = html.escape(short_title)
+            title = html.escape(format_clean_title(item.get("title", ""), max_len=26))
             price = int(item.get("sale_price", 0))
             unit_text = html.escape(item.get("unit_price_text", ""))
             spec_text = html.escape(item.get("spec_summary", ""))
-            rocket = "🚀로켓" if item.get("is_rocket") else ("📦무배" if item.get("is_free_shipping") else "")
             url = item.get("affiliate_url", live_url)
 
-            meta_parts = [x for x in (unit_text, spec_text, rocket) if x]
-            meta_str = f" ({' · '.join(meta_parts)})" if meta_parts else ""
-            lines.append(f"• {title}{meta_str} — <a href=\"{url}\"><b>{price:,}원</b> 최저가</a>")
+            extra_parts = [x for x in (unit_text, spec_text) if x]
+            if not all_rocket and item.get("is_rocket"):
+                extra_parts.append("로켓")
+            extra_str = f" · {' · '.join(extra_parts)}" if extra_parts else ""
+
+            lines.append(f"• {title}\n   <a href=\"{url}\"><b>{price:,}원</b></a>{extra_str}")
         sections.append("\n".join(lines))
 
     # 1건 통합 구성 후, HTML 길이가 3,800자 초과 시 자동 분할 폴백
@@ -403,7 +433,7 @@ def publish_to_public_channel(items: list[dict], live_url: str, display_time: st
         for sec in sections:
             if len(current) + len(sec) + len(footer) > 3800 and current != header:
                 chunks.append(current)
-                current = f"⚡️ <b>[스마트 핫딜] {display_time} 이어보기</b>\n" + sec
+                current = f"⚡️ <b>스마트핫딜 · {display_time} 이어보기</b>\n" + sec
             else:
                 current += "\n" + sec
         current += footer
