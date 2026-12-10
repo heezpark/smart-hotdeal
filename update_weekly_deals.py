@@ -352,9 +352,9 @@ def notify_telegram(msg: str) -> None:
 
 
 def publish_to_public_channel(items: list[dict], live_url: str, display_time: str) -> None:
-    """공개 채널(TELEGRAM_PUBLIC_CHANNEL)이 설정되어 있으면 구독자용 이미지+특가 카드를 자동 발행합니다."""
-    bot_token = (os.getenv("R2_BOT_TOKEN") or os.getenv("TELEGRAM_BOT_TOKEN") or "").strip()
-    channel_id = os.getenv("TELEGRAM_PUBLIC_CHANNEL", "").strip()
+    """공개 채널(@smart_hotdeal_kr)로 구독자용 이미지+특가 카드를 자동 발행합니다."""
+    bot_token = (os.getenv("TELEGRAM_BOT_TOKEN") or os.getenv("R2_BOT_TOKEN") or "").strip()
+    channel_id = (os.getenv("TELEGRAM_PUBLIC_CHANNEL") or "@smart_hotdeal_kr").strip()
     if not bot_token or not channel_id or not items:
         return
 
