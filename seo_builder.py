@@ -297,6 +297,9 @@ def generate_page_html(
                     <p class="hero-desc">{hero_desc}</p>
                     <!-- 4대 핵심 기획전 파트너스 바로가기 버튼 -->
                     <div class="quick-links-bar">
+                        <a href="https://t.me/smart_hotdeal_kr" target="_blank" rel="noopener" class="quick-chip chip-telegram" onclick="if(typeof gtag==='function')gtag('event','telegram_channel_click');">
+                            <span>✈️ 매일 8시 텔레그램 특가 받기</span>
+                        </a>
                         <a href="https://link.coupang.com/a/ioQyhdp6Qu" target="_blank" rel="noopener sponsored" class="quick-chip chip-gold">
                             <span>🎁 오늘의 골드박스 특가</span>
                         </a>
