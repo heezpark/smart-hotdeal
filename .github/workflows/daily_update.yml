@@ -1,0 +1,41 @@
+name: Daily Smart Hotdeal Update
+
+on:
+  schedule:
+    # 매일 한국 시간 오전 08:00 (UTC 23:00) 자동 실행
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-deals:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch Coupang Deals & Build Site
+        env:
+          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python update_weekly_deals.py --ci
+
+      - name: Commit and Push updated site
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html goldbox-deals.html season-deals.html living-deals.html sitemap.xml robots.txt data/deals.json data/deals.js
+          git diff --staged --quiet || (git commit -m "chore: daily smart-hotdeal update" && git push)
