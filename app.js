@@ -9,7 +9,7 @@
     const updateBadge = document.getElementById("update-badge");
     const weekLabel = document.getElementById("week-label");
     const totalDealCount = document.getElementById("total-deal-count");
-    const maxDiscountRate = document.getElementById("max-discount-rate");
+    const rocketDealCount = document.getElementById("rocket-deal-count");
     const categoryTabs = document.getElementById("category-tabs");
     const searchInput = document.getElementById("search-input");
     const sortSelect = document.getElementById("sort-select");
@@ -19,12 +19,7 @@
         return Number(num || 0).toLocaleString("ko-KR") + "원";
     }
 
-    function formatNumber(num) {
-        return Number(num || 0).toLocaleString("ko-KR");
-    }
-
     async function loadDealsData() {
-        // 1순위: 웹서버 환경에서는 최신 deals.json fetch 시도
         try {
             const response = await fetch("./data/deals.json?t=" + Date.now());
             if (response.ok) {
@@ -33,10 +28,9 @@
                 return;
             }
         } catch (err) {
-            // 로컬 file:// 프로토콜에서는 fetch가 차단될 수 있으므로 window.DEALS_DATA 폴백 사용
+            // 로컬 file:// 프로토콜 폴백
         }
 
-        // 2순위: data/deals.js 에 내장된 전역 객체 사용
         if (window.DEALS_DATA) {
             applyData(window.DEALS_DATA);
         }
@@ -44,16 +38,23 @@
 
     function applyData(data) {
         allItems = Array.isArray(data.items) ? data.items : [];
-        if (data.updated_at) {
-            updateBadge.textContent = `📅 최근 업데이트: ${data.updated_at}`;
+        if (updateBadge) {
+            const displayTime = data.updated_at_display || data.updated_at;
+            if (displayTime) {
+                updateBadge.textContent = `📅 마지막 업데이트: ${displayTime}`;
+            }
         }
-        if (data.week_title) {
+        if (weekLabel && data.week_title) {
             weekLabel.textContent = `🔥 ${data.week_title}`;
         }
 
-        totalDealCount.textContent = `${allItems.length}개`;
-        const maxDisc = allItems.reduce((max, item) => Math.max(max, Number(item.discount_rate || 0)), 0);
-        maxDiscountRate.textContent = `최대 ${maxDisc}%`;
+        if (totalDealCount) {
+            totalDealCount.textContent = `${allItems.length}개`;
+        }
+        if (rocketDealCount) {
+            const rocketCnt = allItems.filter((i) => i.is_rocket).length;
+            rocketDealCount.textContent = `${rocketCnt}개`;
+        }
 
         renderDeals();
     }
@@ -65,17 +66,16 @@
             const matchSearch =
                 !q ||
                 (item.title && item.title.toLowerCase().includes(q)) ||
-                (item.ai_comment && item.ai_comment.toLowerCase().includes(q)) ||
+                (item.spec_summary && item.spec_summary.toLowerCase().includes(q)) ||
+                (item.unit_price_text && item.unit_price_text.toLowerCase().includes(q)) ||
                 (item.category && item.category.toLowerCase().includes(q));
             return matchCat && matchSearch;
         });
 
-        if (currentSort === "discount") {
-            filtered.sort((a, b) => (b.discount_rate || 0) - (a.discount_rate || 0));
-        } else if (currentSort === "price-asc") {
+        if (currentSort === "price-asc") {
             filtered.sort((a, b) => (a.sale_price || 0) - (b.sale_price || 0));
-        } else if (currentSort === "reviews") {
-            filtered.sort((a, b) => (b.review_count || 0) - (a.review_count || 0));
+        } else if (currentSort === "price-desc") {
+            filtered.sort((a, b) => (b.sale_price || 0) - (a.sale_price || 0));
         }
 
         return filtered;
@@ -91,24 +91,34 @@
         }
         emptyState.classList.add("hidden");
 
-        list.forEach((item) => {
+        list.forEach((item, index) => {
             const card = document.createElement("article");
             card.className = "deal-card";
 
             const rocketBadge = item.is_rocket
                 ? `<span class="badge-rocket">🚀 로켓배송</span>`
-                : "";
-
-            const originalPriceHtml =
-                item.original_price && item.original_price > item.sale_price
-                    ? `<span class="original-price">${formatPrice(item.original_price)}</span>`
+                : item.is_free_shipping
+                    ? `<span class="badge-rocket">📦 무료배송</span>`
                     : "";
+
+            const unitBadge = item.unit_price_text
+                ? `<span class="badge-discount">💡 ${item.unit_price_text}</span>`
+                : item.category === "오늘의 골드박스"
+                    ? `<span class="badge-discount">⏰ 골드박스 특가</span>`
+                    : "";
+
+            const specHtml = (item.unit_price_text || item.spec_summary)
+                ? `<div class="ai-curation-box">
+                        <span class="ai-curation-label">📌 핵심 규격 · 단가 분석</span>
+                        ${[item.unit_price_text, item.spec_summary].filter(Boolean).join(" · ")}
+                   </div>`
+                : "";
 
             card.innerHTML = `
                 <div class="card-thumb-wrap">
                     <img src="${item.image_url}" alt="${item.title}" class="card-thumb" loading="lazy" onerror="this.src='https://placehold.co/600x400/e2e8f0/475569?text=SMART+HOTDEAL'">
                     <div class="card-badges">
-                        <span class="badge-discount">🔥 ${item.discount_rate || 0}% 특가</span>
+                        ${unitBadge}
                         ${rocketBadge}
                     </div>
                     <span class="badge-category">${item.category || "추천특가"}</span>
@@ -116,32 +126,36 @@
                 <div class="card-body">
                     <h2 class="product-title">${item.title}</h2>
                     <div class="price-row">
-                        <span class="discount-pct">${item.discount_rate || 0}%</span>
                         <span class="sale-price">${formatPrice(item.sale_price)}</span>
-                        ${originalPriceHtml}
                     </div>
-                    <div class="rating-row">
-                        <span class="stars">★ ${item.rating || "4.8"}</span>
-                        <span>(리뷰 ${formatNumber(item.review_count || 100)}+개)</span>
-                    </div>
-                    <div class="ai-curation-box">
-                        <span class="ai-curation-label">💡 에디터 핵심 요약</span>
-                        ${item.ai_comment || "주간 판매량 및 할인율 기준 베스트 추천 상품입니다."}
-                    </div>
+                    ${specHtml}
                     <div class="card-footer">
-                        <a href="${item.affiliate_url}" target="_blank" rel="noopener sponsored" class="cta-btn">
-                            <span>쿠팡 특가 및 상세스펙 확인하기</span>
+                        <a href="${item.affiliate_url}" target="_blank" rel="noopener sponsored" class="cta-btn" data-item-id="${item.item_id || ''}" data-category="${item.category || ''}" data-position="${index + 1}">
+                            <span>쿠팡 실시간 최저가 확인하기</span>
                             <span>👉</span>
                         </a>
                     </div>
                 </div>
             `;
 
+            const ctaLink = card.querySelector(".cta-btn");
+            if (ctaLink) {
+                ctaLink.addEventListener("click", () => {
+                    if (typeof window.gtag === "function") {
+                        window.gtag("event", "partner_click", {
+                            item_id: item.item_id || "",
+                            category: item.category || "",
+                            position: index + 1,
+                            sale_price: item.sale_price || 0,
+                        });
+                    }
+                });
+            }
+
             dealsGrid.appendChild(card);
         });
     }
 
-    // 이벤트 리스너 등록
     if (categoryTabs) {
         categoryTabs.addEventListener("click", (e) => {
             const btn = e.target.closest(".tab-btn");
