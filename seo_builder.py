@@ -257,7 +257,7 @@ def generate_page_html(
 
     <link rel="preconnect" href="https://cdn.jsdelivr.net">
     <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=20261211">
 </head>
 <body>
     <!-- [필수 0순위] 최상단 공정위 경제적 이해관계 명시 고정 배너 (최종 승인 심사 핵심 요소) -->
