@@ -376,12 +376,21 @@ def publish_to_public_channel(items: list[dict], live_url: str, display_time: st
         url = item.get("affiliate_url", live_url)
         img_url = item.get("image_url", "")
 
-        info_line = " · ".join([x for x in (unit_text, spec_text, rocket) if x])
+        spec_only = " · ".join([x for x in (unit_text, spec_text) if x])
+        if spec_only and rocket:
+            info_line = f"📌 {spec_only} · {rocket}\n"
+        elif spec_only:
+            info_line = f"📌 {spec_only}\n"
+        elif rocket:
+            info_line = f"{rocket}\n"
+        else:
+            info_line = ""
+
         caption = (
             f"🔥 <b>[{cat}]</b>\n"
             f"<b>{title}</b>\n\n"
             f"💰 판매가: <b>{price:,}원</b>\n"
-            + (f"📌 {info_line}\n" if info_line else "")
+            + info_line
             + f"\n👉 <a href=\"{url}\">쿠팡 최저가 바로 확인하기</a>\n"
             f"<i>※ 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다.</i>"
         )
