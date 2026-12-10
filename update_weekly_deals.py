@@ -267,6 +267,20 @@ def extract_unit_price_and_spec(title: str, sale_price: int) -> tuple[str, str]:
     return unit_price_text, " · ".join(spec_parts)
 
 
+def resolve_direct_image_url(img_url: str) -> str:
+    """ads-partners.coupang.com 리다이렉트 이미지(광고차단기 차단 원인)를 순수 coupangcdn.com 직링크로 변환합니다."""
+    if not img_url or "ads-partners.coupang.com" not in img_url:
+        return img_url
+    try:
+        resp = requests.get(img_url, allow_redirects=False, timeout=5)
+        loc = resp.headers.get("Location", "").strip()
+        if loc and loc.startswith("http"):
+            return loc
+    except Exception:
+        pass
+    return img_url
+
+
 def build_item(
     idx: int,
     category: str,
@@ -287,6 +301,7 @@ def build_item(
             print(f"  ⚠️ [가격 급변 감지] {title[:22]}... ({old_p:,}원 -> {sale_price:,}원)")
 
     unit_price_text, spec_summary = extract_unit_price_and_spec(title, sale_price)
+    direct_img = resolve_direct_image_url(prod.get("productImage", ""))
 
     return {
         "id": f"deal-{idx:03d}",
@@ -298,7 +313,7 @@ def build_item(
         "spec_summary": spec_summary,
         "is_rocket": bool(prod.get("isRocket", False)),
         "is_free_shipping": bool(prod.get("isFreeShipping", False)),
-        "image_url": prod.get("productImage", ""),
+        "image_url": direct_img,
         "affiliate_url": affiliate_url,
         "collected_at": collected_at_iso,
     }
