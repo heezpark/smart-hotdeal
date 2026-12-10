@@ -191,20 +191,21 @@ def extract_item_id(affiliate_url: str, fallback_id: str = "") -> str:
 def extract_unit_price_and_spec(title: str, sale_price: int) -> tuple[str, str]:
     """
     상품명과 판매가에서 실제 계산 가능한 단위당 가격과 핵심 스펙만 추출합니다.
-    허위/추정 데이터 없이 파싱 성공 시에만 반환하고, 실패 시 빈 문자열을 반환합니다.
+    - 단가 오계산(예: 30개입 박스 가격을 1개 무게 100g으로 나누는 함정)을 막기 위해
+      곱셈형(예: 100매 x 10팩) 또는 총량·세트 구성이 명확히 표기된 경우에만 단가를 계산합니다.
+    - 단일 중량/용량 표기만 있는 경우는 단가를 계산하지 않습니다.
     """
     if sale_price <= 0:
         return "", ""
 
-    # 가전·배터리·물리적 규격 제품은 단가 계산 대상에서 제외하고 스펙만 표시
-    is_appliance = any(k in title for k in ("가습기", "전기요", "보조배터리", "mAh", "운동화", "밀폐용기", "행거", "핫팩", "충전기"))
+    unit_price_text = ""
 
-    # 1. 곱셈형 수량/용량 (예: 100매 x 10팩, 500ml*20, 100g x 5개)
+    # 1. 곱셈형 총량/수량 (예: 100매 x 10팩, 500ml*20, 100g x 30개)
     mult_match = re.search(
         r"(\d+(?:\.\d+)?)\s*(매|개입|개|p|P|팩|롤|포|종|정|구|봉|병|캔|ml|mL|L|g|kg)\s*[xX*×]\s*(\d+)\s*(팩|개|입|박스|세트|봉|병|캔|p|P)?",
         title,
     )
-    if mult_match and not is_appliance:
+    if mult_match:
         val1 = float(mult_match.group(1))
         unit1 = mult_match.group(2)
         val2 = float(mult_match.group(3))
@@ -213,45 +214,45 @@ def extract_unit_price_and_spec(title: str, sale_price: int) -> tuple[str, str]:
             total_ml = total * (1000 if unit1 == "L" else 1)
             if total_ml >= 100:
                 per_100 = round(sale_price / (total_ml / 100))
-                return f"100ml당 약 {per_100:,}원", f"총 {int(total_ml):,}ml 대용량"
+                unit_price_text = f"100ml당 약 {per_100:,}원"
         elif unit1 in ("g", "kg"):
             total_g = total * (1000 if unit1 == "kg" else 1)
             if total_g >= 100:
                 per_100 = round(sale_price / (total_g / 100))
-                return f"100g당 약 {per_100:,}원", f"총 {int(total_g):,}g 구성"
-        else:
-            if total >= 2:
-                unit_label = "매" if unit1 == "매" else ("롤" if unit1 == "롤" else ("포" if unit1 == "포" else "개"))
-                per_one = round(sale_price / total)
-                return f"1{unit_label}당 약 {per_one:,}원", f"총 {int(total):,}{unit_label} 구성"
+                unit_price_text = f"100g당 약 {per_100:,}원"
+        elif total >= 2:
+            unit_label = "매" if unit1 == "매" else ("롤" if unit1 == "롤" else ("포" if unit1 == "포" else "개"))
+            per_one = round(sale_price / total)
+            unit_price_text = f"1{unit_label}당 약 {per_one:,}원"
 
-    # 2. 단일 수량/단위 (예: 200매, 14종, 10p, 20개입, 30포, 1.5kg)
-    if not is_appliance:
-        cnt_match = re.search(r"(\d+)\s*(매|롤|포|정|개입|개|p|P|팩|종|세트)\b", title)
-        if cnt_match:
-            cnt = int(cnt_match.group(1))
-            unit = cnt_match.group(2)
-            if 2 <= cnt <= 2000:
-                unit_label = "매" if unit == "매" else ("롤" if unit == "롤" else ("포" if unit == "포" else ("종" if unit == "종" else "개")))
-                per_one = round(sale_price / cnt)
-                return f"1{unit_label}당 약 {per_one:,}원", f"{cnt}{unit_label} 구성"
-
-        weight_match = re.search(r"(\d+(?:\.\d+)?)\s*(kg|g|L|ml|mL)\b", title)
-        if weight_match:
-            val = float(weight_match.group(1))
-            unit = weight_match.group(2)
+    # 2. 총량/세트가 명시된 경우 (예: '총 1000매', '총 2kg', '14종 세트', '10p 세트', '20개입 세트')
+    if not unit_price_text:
+        explicit_total = re.search(r"총\s*(\d+(?:\.\d+)?)\s*(매|롤|포|개|p|P|kg|g|L|ml|mL)", title)
+        if explicit_total:
+            val = float(explicit_total.group(1))
+            unit = explicit_total.group(2)
             if unit in ("kg", "g"):
                 total_g = val * (1000 if unit == "kg" else 1)
                 if total_g >= 100:
-                    per_100 = round(sale_price / (total_g / 100))
-                    return f"100g당 약 {per_100:,}원", f"용량 {val:g}{unit}"
+                    unit_price_text = f"100g당 약 {round(sale_price / (total_g / 100)):,}원"
             elif unit in ("L", "ml", "mL"):
                 total_ml = val * (1000 if unit == "L" else 1)
                 if total_ml >= 100:
-                    per_100 = round(sale_price / (total_ml / 100))
-                    return f"100ml당 약 {per_100:,}원", f"용량 {val:g}{unit}"
+                    unit_price_text = f"100ml당 약 {round(sale_price / (total_ml / 100)):,}원"
+            elif val >= 2:
+                unit_label = "매" if unit == "매" else ("롤" if unit == "롤" else ("포" if unit == "포" else "개"))
+                unit_price_text = f"1{unit_label}당 약 {round(sale_price / val):,}원"
 
-    # 3. 가전/배터리 등 스펙 추출 (단가는 비워둠)
+    if not unit_price_text:
+        set_match = re.search(r"(\d+)\s*(종|p|P|개입|개|팩|롤)\s*세트", title)
+        if set_match:
+            cnt = int(set_match.group(1))
+            unit = set_match.group(2)
+            if 2 <= cnt <= 2000:
+                unit_label = "종" if unit == "종" else ("롤" if unit == "롤" else "개")
+                unit_price_text = f"1{unit_label}당 약 {round(sale_price / cnt):,}원"
+
+    # 3. 핵심 스펙 추출 (제목이 잘릴 때 누락 방지용)
     spec_parts = []
     cap_match = re.search(r"(\d+(?:,\d+)?\s*(?:mAh|ml|mL|L|W))", title, re.IGNORECASE)
     if cap_match:
@@ -262,12 +263,8 @@ def extract_unit_price_and_spec(title: str, sale_price: int) -> tuple[str, str]:
         spec_parts.append("올스텐")
     if "탄소" in title:
         spec_parts.append("탄소열선")
-    if "캡형" in title:
-        spec_parts.append("캡형")
-    if "대용량" in title:
-        spec_parts.append("대용량")
 
-    return "", " · ".join(spec_parts)
+    return unit_price_text, " · ".join(spec_parts)
 
 
 def build_item(
@@ -409,16 +406,26 @@ def publish_to_public_channel(items: list[dict], live_url: str, display_time: st
             continue
         lines = [f"\n{cat_header}"]
         for item in cat_items:
-            title = html.escape(format_clean_title(item.get("title", ""), max_len=26))
+            raw_short = format_clean_title(item.get("title", ""), max_len=26)
+            spec_raw = item.get("spec_summary", "").strip()
+            # 잘린 제목에 핵심 스펙이 누락된 경우에만 제목 뒤 괄호로 복원 (이미 제목에 있으면 생략)
+            missing_specs = [
+                tok.strip() for tok in spec_raw.split("·")
+                if tok.strip() and tok.strip().lower() not in raw_short.lower()
+            ]
+            if missing_specs:
+                raw_short = f"{raw_short} ({' · '.join(missing_specs)})"
+
+            title = html.escape(raw_short)
             price = int(item.get("sale_price", 0))
             unit_text = html.escape(item.get("unit_price_text", ""))
-            spec_text = html.escape(item.get("spec_summary", ""))
             url = item.get("affiliate_url", live_url)
 
-            extra_parts = [x for x in (unit_text, spec_text) if x]
+            # 가격 줄에는 오직 가격 + (계산된 단가가 있을 때만) 단가만 표시 (일반 스펙 혼동 방지)
+            price_extra = [x for x in (unit_text,) if x]
             if not all_rocket and item.get("is_rocket"):
-                extra_parts.append("로켓")
-            extra_str = f" · {' · '.join(extra_parts)}" if extra_parts else ""
+                price_extra.append("로켓")
+            extra_str = f" ({' · '.join(price_extra)})" if price_extra else ""
 
             lines.append(f"• {title}\n   <a href=\"{url}\"><b>{price:,}원</b></a>{extra_str}")
         sections.append("\n".join(lines))
@@ -560,7 +567,14 @@ def update_weekly_deals(ci_mode: bool = False) -> bool:
             and p.get("productName", "") not in seen_titles
         ]
         deduped = deduplicate_and_pick_cheapest(cand)
-        best = min(deduped, key=lambda x: float(x.get("productPrice", 9999999))) if deduped else None
+
+        def slot_score(p: dict) -> float:
+            """가격 기준 정렬하되, 명확한 총량 단가가 파싱되는 상품에 10% 가산점(Soft preference) 부여."""
+            price = float(p.get("productPrice", 9999999))
+            unit_txt, _ = extract_unit_price_and_spec(p.get("productName", ""), int(price))
+            return price * 0.90 if unit_txt else price
+
+        best = min(deduped, key=slot_score) if deduped else None
         if best:
             item = build_item(idx_counter, slot["category"], best, collected_at_iso, prev_prices)
             collected_items.append(item)
