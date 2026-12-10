@@ -352,105 +352,85 @@ def notify_telegram(msg: str) -> None:
 
 
 def publish_to_public_channel(items: list[dict], live_url: str, display_time: str) -> None:
-    """공개 채널(@smart_hotdeal_kr)로 구독자용 이미지+특가 카드를 자동 발행합니다."""
+    """공개 채널(@smart_hotdeal_kr)로 12개 전체 특가 다이제스트 1건을 통합 발행합니다.
+    (4,096자 한도 안전장치: HTML 길이 3,800자 초과 시 카테고리 단위로 자동 분할 발송)
+    """
     bot_token = (os.getenv("TELEGRAM_BOT_TOKEN") or os.getenv("R2_BOT_TOKEN") or "").strip()
     channel_id = (os.getenv("TELEGRAM_PUBLIC_CHANNEL") or "@smart_hotdeal_kr").strip()
     if not bot_token or not channel_id or not items:
         return
 
-    # 채널 홍보용 핵심 3개 엄선 (골드박스 2개 + 시즌 특가 1개)
-    goldbox_picks = [i for i in items if i.get("category") == "오늘의 골드박스"][:2]
-    season_picks = [i for i in items if i.get("category") == "시즌·인기 특가"][:1]
-    featured = goldbox_picks + season_picks
-    if not featured:
-        featured = items[:3]
+    category_order = [
+        ("오늘의 골드박스", "🎁 <b>오늘의 골드박스</b>"),
+        ("시즌·인기 특가", "🔥 <b>시즌·인기 특가</b>"),
+        ("생활·육아·펫", "🛒 <b>생활·육아·펫 베스트</b>"),
+    ]
 
-    print(f"📢 공개 채널({channel_id}) 특가 포스팅 {len(featured)}건 발행 중...")
-    for item in featured:
-        title = html.escape(item.get("title", ""))
-        cat = html.escape(item.get("category", "특가"))
-        price = int(item.get("sale_price", 0))
-        unit_text = html.escape(item.get("unit_price_text", ""))
-        spec_text = html.escape(item.get("spec_summary", ""))
-        rocket = "🚀 로켓배송" if item.get("is_rocket") else ("📦 무료배송" if item.get("is_free_shipping") else "")
-        url = item.get("affiliate_url", live_url)
-        img_url = item.get("image_url", "")
-
-        spec_only = " · ".join([x for x in (unit_text, spec_text) if x])
-        if spec_only and rocket:
-            info_line = f"📌 {spec_only} · {rocket}\n"
-        elif spec_only:
-            info_line = f"📌 {spec_only}\n"
-        elif rocket:
-            info_line = f"{rocket}\n"
-        else:
-            info_line = ""
-
-        caption = (
-            f"🔥 <b>[{cat}]</b>\n"
-            f"<b>{title}</b>\n\n"
-            f"💰 판매가: <b>{price:,}원</b>\n"
-            + info_line
-            + f"\n👉 <a href=\"{url}\">쿠팡 최저가 바로 확인하기</a>\n"
-            f"<i>※ 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다.</i>"
-        )
-
-        sent = False
-        if img_url:
-            try:
-                res = requests.post(
-                    f"https://api.telegram.org/bot{bot_token}/sendPhoto",
-                    json={
-                        "chat_id": channel_id,
-                        "photo": img_url,
-                        "caption": caption,
-                        "parse_mode": "HTML",
-                    },
-                    timeout=15,
-                )
-                if res.status_code == 200:
-                    sent = True
-            except Exception:
-                pass
-
-        if not sent:
-            try:
-                requests.post(
-                    f"https://api.telegram.org/bot{bot_token}/sendMessage",
-                    json={
-                        "chat_id": channel_id,
-                        "text": caption,
-                        "parse_mode": "HTML",
-                        "disable_web_page_preview": True,
-                    },
-                    timeout=15,
-                )
-            except Exception as e:
-                print(f"  ⚠️ 공개 채널 발송 오류: {e}")
-
-        time.sleep(0.8)
-
-    # 전체 12개 모아보기 마무리 안내
-    summary_text = (
-        f"⚡️ <b>[스마트 핫딜] {display_time} 전체 특가 ({len(items)}종)</b>\n"
-        f"오늘의 골드박스 · 시즌 인기템 · 생활·육아·펫 최저가를 한눈에 확인하세요.\n\n"
-        f"🌐 <a href=\"{live_url}\">전체 {len(items)}개 특가 모아보기</a>"
+    header = f"⚡️ <b>[스마트 핫딜] {display_time} 오늘의 특가 ({len(items)}종)</b>\n"
+    footer = (
+        f"\n🌐 <a href=\"{live_url}\">전체 {len(items)}종 한눈에 보기 (스마트 핫딜)</a>\n"
+        f"<i>※ 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</i>"
     )
-    try:
-        requests.post(
-            f"https://api.telegram.org/bot{bot_token}/sendMessage",
-            json={
-                "chat_id": channel_id,
-                "text": summary_text,
-                "parse_mode": "HTML",
-                "disable_web_page_preview": True,
-                "link_preview_options": {"is_disabled": True},
-            },
-            timeout=15,
-        )
-        print("  ✅ 공개 채널 특가 포스팅 발행 완료!")
-    except Exception as e:
-        print(f"  ⚠️ 공개 채널 요약 발송 오류: {e}")
+
+    sections = []
+    for cat_key, cat_header in category_order:
+        cat_items = [i for i in items if i.get("category") == cat_key]
+        if not cat_items:
+            continue
+        lines = [f"\n{cat_header}"]
+        for item in cat_items:
+            raw_title = item.get("title", "").strip()
+            short_title = raw_title if len(raw_title) <= 34 else raw_title[:33] + "…"
+            title = html.escape(short_title)
+            price = int(item.get("sale_price", 0))
+            unit_text = html.escape(item.get("unit_price_text", ""))
+            spec_text = html.escape(item.get("spec_summary", ""))
+            rocket = "🚀로켓" if item.get("is_rocket") else ("📦무배" if item.get("is_free_shipping") else "")
+            url = item.get("affiliate_url", live_url)
+
+            meta_parts = [x for x in (unit_text, spec_text, rocket) if x]
+            meta_str = f" ({' · '.join(meta_parts)})" if meta_parts else ""
+            lines.append(f"• {title}{meta_str} — <a href=\"{url}\"><b>{price:,}원</b> 최저가</a>")
+        sections.append("\n".join(lines))
+
+    # 1건 통합 구성 후, HTML 길이가 3,800자 초과 시 자동 분할 폴백
+    full_msg = header + "\n".join(sections) + footer
+    chunks = []
+    if len(full_msg) <= 3800:
+        chunks.append(full_msg)
+    else:
+        current = header
+        for sec in sections:
+            if len(current) + len(sec) + len(footer) > 3800 and current != header:
+                chunks.append(current)
+                current = f"⚡️ <b>[스마트 핫딜] {display_time} 이어보기</b>\n" + sec
+            else:
+                current += "\n" + sec
+        current += footer
+        chunks.append(current)
+
+    print(f"📢 공개 채널({channel_id}) 다이제스트 {len(chunks)}건 발행 중... (총 {len(full_msg)}자)")
+    for idx, chunk in enumerate(chunks, 1):
+        try:
+            res = requests.post(
+                f"https://api.telegram.org/bot{bot_token}/sendMessage",
+                json={
+                    "chat_id": channel_id,
+                    "text": chunk,
+                    "parse_mode": "HTML",
+                    "disable_web_page_preview": True,
+                    "link_preview_options": {"is_disabled": True},
+                },
+                timeout=15,
+            )
+            if res.status_code == 200:
+                print(f"  ✅ 공개 채널 다이제스트 발송 성공 ({idx}/{len(chunks)})")
+            else:
+                print(f"  ⚠️ 공개 채널 발송 실패 [HTTP {res.status_code}]: {res.text[:200]}")
+        except Exception as e:
+            print(f"  ⚠️ 공개 채널 발송 오류: {e}")
+        if idx < len(chunks):
+            time.sleep(0.5)
 
 
 def update_weekly_deals(ci_mode: bool = False) -> bool:
