@@ -23,9 +23,11 @@
     padding: 0;
 }
 
-html {
+html,
+body {
+    width: 100%;
     max-width: 100%;
-    overflow-x: clip;
+    overflow-x: hidden;
 }
 
 body {
@@ -36,6 +38,13 @@ body {
     -webkit-font-smoothing: antialiased;
     word-break: keep-all;
     overflow-wrap: break-word;
+    position: relative;
+}
+
+header,
+section,
+main,
+footer {
     max-width: 100%;
     overflow-x: clip;
 }
