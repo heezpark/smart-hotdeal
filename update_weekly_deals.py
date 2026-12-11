@@ -32,6 +32,7 @@ BASE_DIR = Path(__file__).resolve().parent
 SITE_DIR = BASE_DIR / "site" if (BASE_DIR / "site").exists() else BASE_DIR
 DATA_JSON_PATH = SITE_DIR / "data" / "deals.json"
 DATA_JS_PATH = SITE_DIR / "data" / "deals.js"
+LAST_SEND_PATH = SITE_DIR / "data" / "last_send.json"
 
 DOMAIN = "https://api-gateway.coupang.com"
 KST = timezone(timedelta(hours=9))
@@ -381,14 +382,36 @@ def format_clean_title(raw_title: str, max_len: int = 26) -> str:
     return acc + "…"
 
 
-def publish_to_public_channel(items: list[dict], live_url: str, display_time: str) -> None:
+def read_last_send_date() -> str:
+    """마지막 공개 채널 발송 성공 날짜(KST, YYYY-MM-DD)를 읽습니다."""
+    try:
+        return json.loads(LAST_SEND_PATH.read_text(encoding="utf-8")).get("date", "")
+    except Exception:
+        return ""
+
+
+def write_last_send_record() -> None:
+    """텔레그램 발송이 실제로 성공했을 때만 호출합니다."""
+    now = datetime.now(KST)
+    LAST_SEND_PATH.parent.mkdir(parents=True, exist_ok=True)
+    LAST_SEND_PATH.write_text(
+        json.dumps(
+            {"date": now.strftime("%Y-%m-%d"), "sent_at": now.isoformat(timespec="seconds")},
+            ensure_ascii=False,
+            indent=2,
+        ) + "\n",
+        encoding="utf-8",
+    )
+
+
+def publish_to_public_channel(items: list[dict], live_url: str, display_time: str) -> bool:
     """공개 채널(@smart_hotdeal_kr)로 최종 모바일 최적화 다이제스트 1건을 통합 발행합니다.
     (4,096자 한도 안전장치: HTML 길이 3,800자 초과 시 카테고리 단위로 자동 분할 발송)
     """
     bot_token = (os.getenv("TELEGRAM_BOT_TOKEN") or os.getenv("R2_BOT_TOKEN") or "").strip()
     channel_id = (os.getenv("TELEGRAM_PUBLIC_CHANNEL") or "@smart_hotdeal_kr").strip()
     if not bot_token or not channel_id or not items:
-        return
+        return False
 
     category_order = [
         ("오늘의 골드박스", "골드박스", "▍<b>오늘의 골드박스</b>"),
@@ -462,6 +485,7 @@ def publish_to_public_channel(items: list[dict], live_url: str, display_time: st
         chunks.append(current)
 
     print(f"📢 공개 채널({channel_id}) 다이제스트 {len(chunks)}건 발행 중... (총 {len(full_msg)}자)")
+    sent_ok = True
     for idx, chunk in enumerate(chunks, 1):
         try:
             res = requests.post(
@@ -475,14 +499,17 @@ def publish_to_public_channel(items: list[dict], live_url: str, display_time: st
                 },
                 timeout=15,
             )
-            if res.status_code == 200:
+            if res.status_code == 200 and res.json().get("ok"):
                 print(f"  ✅ 공개 채널 다이제스트 발송 성공 ({idx}/{len(chunks)})")
             else:
+                sent_ok = False
                 print(f"  ⚠️ 공개 채널 발송 실패 [HTTP {res.status_code}]: {res.text[:200]}")
         except Exception as e:
+            sent_ok = False
             print(f"  ⚠️ 공개 채널 발송 오류: {e}")
         if idx < len(chunks):
             time.sleep(0.5)
+    return sent_ok
 
 
 def update_weekly_deals(ci_mode: bool = False, force_publish: bool = False) -> bool:
@@ -604,14 +631,6 @@ def update_weekly_deals(ci_mode: bool = False, force_publish: bool = False) -> b
     week_num = (now.day - 1) // 7 + 1
     today_str = now.strftime("%Y-%m-%d")
 
-    # 직전 발행 날짜 확인 (같은 날 GitHub cron 지연 재실행 시 공개 채널 중복 발송 차단)
-    prev_updated_at = ""
-    if DATA_JSON_PATH.exists():
-        try:
-            prev_updated_at = json.loads(DATA_JSON_PATH.read_text(encoding="utf-8")).get("updated_at", "")
-        except Exception:
-            pass
-
     payload = {
         "updated_at": today_str,
         "updated_at_iso": collected_at_iso,
@@ -640,18 +659,21 @@ def update_weekly_deals(ci_mode: bool = False, force_publish: bool = False) -> b
         except Exception as e:
             print(f"  ⚠️ 배포 중 오류: {e}")
 
-    # 공개 채널(@smart_hotdeal_kr) 발행 가드 (개인 스토미 봇 중복 알림 생략)
-    # ① 시간대: KST 07:30~12:00 밖이면 발송 생략 (cron 극심한 지연 시 저녁 오발송 방지)
-    # ② 중복: 오늘 이미 발행했으면 생략
+    # 공개 채널(@smart_hotdeal_kr) 발행 가드
+    # ① 시간대: KST 07:30~12:00 밖이면 발송 생략 (cron 지연 시 저녁 오발송 방지)
+    # ② 중복: 오늘 발송 성공 기록이 있으면 생략 (사이트 갱신일과 분리)
     minute_of_day = now.hour * 60 + now.minute
     in_send_window = 7 * 60 + 30 <= minute_of_day <= 12 * 60
 
     if not force_publish and not in_send_window:
         print(f"⏭️ {now:%H:%M} KST — 발송 시간대(07:30~12:00) 밖이라 공개 채널 발송을 생략합니다.")
-    elif prev_updated_at == today_str and not force_publish:
-        print(f"⏭️ 오늘({today_str}) 이미 발행된 이력이 있어 공개 채널 중복 발송을 건너뜁니다.")
+    elif not force_publish and read_last_send_date() == today_str:
+        print(f"⏭️ 오늘({today_str}) 발송 성공 기록이 있어 공개 채널 발송을 건너뜁니다.")
     else:
-        publish_to_public_channel(collected_items, live_url, payload["updated_at_display"])
+        if publish_to_public_channel(collected_items, live_url, payload["updated_at_display"]):
+            write_last_send_record()
+        else:
+            print("⚠️ 공개 채널 발송 실패 — 기록을 남기지 않습니다. 다음 실행에서 재시도합니다.")
     print(f"\n🎉 [완료] 총 {len(collected_items)}개 정직한 단가 기반 상품 업데이트 완료!")
     return True
 
