@@ -640,8 +640,15 @@ def update_weekly_deals(ci_mode: bool = False, force_publish: bool = False) -> b
         except Exception as e:
             print(f"  ⚠️ 배포 중 오류: {e}")
 
-    # 공개 채널(@smart_hotdeal_kr) 하루 1회 발행 가드 (개인 스토미 봇 중복 알림 생략)
-    if prev_updated_at == today_str and not force_publish:
+    # 공개 채널(@smart_hotdeal_kr) 발행 가드 (개인 스토미 봇 중복 알림 생략)
+    # ① 시간대: KST 07:30~12:00 밖이면 발송 생략 (cron 극심한 지연 시 저녁 오발송 방지)
+    # ② 중복: 오늘 이미 발행했으면 생략
+    minute_of_day = now.hour * 60 + now.minute
+    in_send_window = 7 * 60 + 30 <= minute_of_day <= 12 * 60
+
+    if not force_publish and not in_send_window:
+        print(f"⏭️ {now:%H:%M} KST — 발송 시간대(07:30~12:00) 밖이라 공개 채널 발송을 생략합니다.")
+    elif prev_updated_at == today_str and not force_publish:
         print(f"⏭️ 오늘({today_str}) 이미 발행된 이력이 있어 공개 채널 중복 발송을 건너뜁니다.")
     else:
         publish_to_public_channel(collected_items, live_url, payload["updated_at_display"])
