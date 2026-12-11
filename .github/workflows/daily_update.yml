@@ -2,9 +2,15 @@ name: Daily Smart Hotdeal Update
 
 on:
   schedule:
-    # 매일 한국 시간 오전 08:00 (UTC 23:00) 자동 실행
-    - cron: "0 23 * * *"
+    # 매일 한국 시간 오전 07:53 (UTC 22:53) — 1차 자동 실행
+    - cron: "53 22 * * *"
+    # 매일 한국 시간 오전 08:40 (UTC 23:40) — 안전망 백업 (가드가 중복 차단)
+    - cron: "40 23 * * *"
   workflow_dispatch:
+
+concurrency:
+  group: daily-hotdeal-update
+  cancel-in-progress: false
 
 permissions:
   contents: write
