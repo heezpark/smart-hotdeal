@@ -485,7 +485,7 @@ def publish_to_public_channel(items: list[dict], live_url: str, display_time: st
             time.sleep(0.5)
 
 
-def update_weekly_deals(ci_mode: bool = False) -> bool:
+def update_weekly_deals(ci_mode: bool = False, force_publish: bool = False) -> bool:
     access_key = os.getenv("COUPANG_ACCESS_KEY", "").strip()
     secret_key = os.getenv("COUPANG_SECRET_KEY", "").strip()
 
@@ -602,8 +602,18 @@ def update_weekly_deals(ci_mode: bool = False) -> bool:
         return False
 
     week_num = (now.day - 1) // 7 + 1
+    today_str = now.strftime("%Y-%m-%d")
+
+    # 직전 발행 날짜 확인 (같은 날 GitHub cron 지연 재실행 시 공개 채널 중복 발송 차단)
+    prev_updated_at = ""
+    if DATA_JSON_PATH.exists():
+        try:
+            prev_updated_at = json.loads(DATA_JSON_PATH.read_text(encoding="utf-8")).get("updated_at", "")
+        except Exception:
+            pass
+
     payload = {
-        "updated_at": now.strftime("%Y-%m-%d"),
+        "updated_at": today_str,
         "updated_at_iso": collected_at_iso,
         "updated_at_display": f"{now.month}월 {now.day}일 {now.strftime('%H:%M')}",
         "week_title": f"{now.month}월 {week_num}주차 오늘의 골드박스 & 시즌 특가",
@@ -630,8 +640,11 @@ def update_weekly_deals(ci_mode: bool = False) -> bool:
         except Exception as e:
             print(f"  ⚠️ 배포 중 오류: {e}")
 
-    # 공개 채널(@smart_hotdeal_kr)에 1건 다이제스트 발행 (개인 스토미 봇 중복 알림 생략)
-    publish_to_public_channel(collected_items, live_url, payload["updated_at_display"])
+    # 공개 채널(@smart_hotdeal_kr) 하루 1회 발행 가드 (개인 스토미 봇 중복 알림 생략)
+    if prev_updated_at == today_str and not force_publish:
+        print(f"⏭️ 오늘({today_str}) 이미 발행된 이력이 있어 공개 채널 중복 발송을 건너뜁니다.")
+    else:
+        publish_to_public_channel(collected_items, live_url, payload["updated_at_display"])
     print(f"\n🎉 [완료] 총 {len(collected_items)}개 정직한 단가 기반 상품 업데이트 완료!")
     return True
 
@@ -639,6 +652,7 @@ def update_weekly_deals(ci_mode: bool = False) -> bool:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--ci", action="store_true", help="GitHub Actions CI 모드 (API 업로드 생략)")
+    parser.add_argument("--force-publish", action="store_true", help="같은 날에도 공개 채널 강제 재발행")
     args = parser.parse_args()
-    success = update_weekly_deals(ci_mode=args.ci)
+    success = update_weekly_deals(ci_mode=args.ci, force_publish=args.force_publish)
     sys.exit(0 if success else 1)
