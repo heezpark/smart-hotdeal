@@ -528,14 +528,29 @@ def update_weekly_deals(ci_mode: bool = False, force_publish: bool = False) -> b
     seen_titles = set()
     idx_counter = 1
 
-    # 1. [오늘의 골드박스] 4개 엄선
+    # 1. [오늘의 골드박스] 4개 엄선 (옵션코드만 적힌 티켓·입장권류 제외)
     try:
         goldbox_list = fetch_goldbox(access_key, secret_key)
+
+        def is_valid_goldbox_item(p: dict) -> bool:
+            name = (p.get("productName") or "").strip()
+            cat_name = (p.get("categoryName") or "").strip()
+            if not name or len(name) < 4:
+                return False
+            if re.match(r"^[A-Za-z]\d+\s*[\.\-\)]", name):
+                return False
+            if any(k in name for k in ("입장권", "이용권", "숙박권", "관람권", "패스권", "티켓")):
+                return False
+            if any(k in cat_name for k in ("여행", "티켓")):
+                return False
+            return True
+
+        clean_gb = [p for p in goldbox_list if is_valid_goldbox_item(p)]
         preferred = [
-            p for p in goldbox_list
+            p for p in clean_gb
             if 10000 <= float(p.get("productPrice", 0)) <= 150000
         ]
-        pool_gb = preferred if len(preferred) >= 4 else goldbox_list
+        pool_gb = preferred if len(preferred) >= 4 else (clean_gb if clean_gb else goldbox_list)
         used_gb_cats = set()
         gb_selected = []
 
