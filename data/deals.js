@@ -1,8 +1,8 @@
 // 로컬 브라우저(file://) 및 정적 웹서버 모두에서 즉시 로드되도록 동기화된 데이터 파일입니다.
 window.DEALS_DATA = {
   "updated_at": "2026-12-13",
-  "updated_at_iso": "2026-12-13T08:00:54+09:00",
-  "updated_at_display": "12월 13일 08:00",
+  "updated_at_iso": "2026-12-13T18:48:49+09:00",
+  "updated_at_display": "12월 13일 18:48",
   "week_title": "12월 2주차 오늘의 골드박스 & 시즌 특가",
   "items": [
     {
@@ -15,9 +15,9 @@ window.DEALS_DATA = {
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://image15.coupangcdn.com/image/retail/images/76383476284976-beeac87e-878a-434d-9b87-acc1ecbc6961.jpg",
+      "image_url": "https://img5a.coupangcdn.com/image/retail/images/76383476284976-beeac87e-878a-434d-9b87-acc1ecbc6961.jpg",
       "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9039379842&itemId=5700559406&vendorItemId=92187217244&traceid=V0-143-f0de6cc045f18ac6&pt=0&slot=1",
-      "collected_at": "2026-12-13T08:00:54+09:00"
+      "collected_at": "2026-12-13T18:48:49+09:00"
     },
     {
       "id": "deal-002",
@@ -29,65 +29,65 @@ window.DEALS_DATA = {
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://image5.coupangcdn.com/image/retail/images/100331567406296-fdc28fdd-a68f-415e-bb71-b5d79cf89c32.jpg",
+      "image_url": "https://image3.coupangcdn.com/image/retail/images/100331567406296-fdc28fdd-a68f-415e-bb71-b5d79cf89c32.jpg",
       "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=6570687310&itemId=17553901185&vendorItemId=76365551329&traceid=V0-143-bcbb48c13b8cbee8&pt=0&slot=2",
-      "collected_at": "2026-12-13T08:00:54+09:00"
+      "collected_at": "2026-12-13T18:48:49+09:00"
     },
     {
       "id": "deal-003",
-      "item_id": "24067286130",
+      "item_id": "29495369957",
       "category": "오늘의 골드박스",
-      "title": "동원샘물 무라벨",
-      "sale_price": 12420,
+      "title": "더독 노령견용 강아지 닥터 소프트 사료",
+      "sale_price": 25120,
       "unit_price_text": "",
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://image6.coupangcdn.com/image/retail/images/357720465227725-13ca924d-594d-4783-9602-2bb0730c31ca.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=7869554357&itemId=24067286130&vendorItemId=86493937835&traceid=V0-143-17c2a755e3c9640f&pt=0&slot=5",
-      "collected_at": "2026-12-13T08:00:54+09:00"
+      "image_url": "https://img4a.coupangcdn.com/image/retail/images/2026/11/04/10/4/62d9b614-92f2-46bf-972c-90a089a295a7.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=7783775826&itemId=29495369957&vendorItemId=96272915368&traceid=V0-143-3641835608e57fd4&pt=0&slot=5",
+      "collected_at": "2026-12-13T18:48:49+09:00"
     },
     {
       "id": "deal-004",
-      "item_id": "7620833092",
+      "item_id": "19931894152",
       "category": "오늘의 골드박스",
-      "title": "[로켓프레시] 가농 금계란 갓 낳은 신선한 1+등급 무항생제 초란 M(중란)",
-      "sale_price": 12900,
+      "title": "스카치브라이트 제로 스크래치 스펀지 수세미",
+      "sale_price": 12500,
       "unit_price_text": "",
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://image1.coupangcdn.com/image/retail/images/345163048572195-a67ee8fe-da90-422a-a6e4-0914b53754b3.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=129939903&itemId=7620833092&vendorItemId=74911311428&traceid=V0-143-2fc5a5510957ffd3&pt=0&slot=9",
-      "collected_at": "2026-12-13T08:00:54+09:00"
+      "image_url": "https://image12.coupangcdn.com/image/1025_amir_coupang_oct_80k/5c51/451db6536ed849e1a82ef6d8262d450bafd74f73670967b5eb0e401d9fbf.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=7563594776&itemId=19931894152&vendorItemId=70574831472&traceid=V0-143-20f418e19efffa8f&pt=0&slot=8",
+      "collected_at": "2026-12-13T18:48:49+09:00"
     },
     {
       "id": "deal-005",
-      "item_id": "28974664576",
+      "item_id": "28759928303",
       "category": "시즌·인기 특가",
-      "title": "홈해락 대용량 가습기 4구 분사 습도표시 무드등 무소음 가습기 4L",
-      "sale_price": 18990,
+      "title": "MIFAN 3구 분무 초음파 가습기 3.5L 무소음 무드등 탁상용 가정용 USB 무선 가습기",
+      "sale_price": 15900,
       "unit_price_text": "",
-      "spec_summary": "4L",
+      "spec_summary": "5L",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://img2a.coupangcdn.com/image/vendor_inventory/23b2/64e2c87d51ebed92dca7d7d9b7e9988d6a58640adbdac42e875bb2f96045.png",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9688346664&itemId=28974664576&vendorItemId=95904254633&traceid=V0-153-c3c9f5b468824b08&requestid=20261213080055738219286733&token=31850C%7CMIXED&pt=0&slot=4",
-      "collected_at": "2026-12-13T08:00:54+09:00"
+      "image_url": "https://image4.coupangcdn.com/image/vendor_inventory/a4b0/4800e62f95f7b65809b00bcfd55b35c7012426e82d9483d4f6b2a38c0e98.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9629159043&itemId=28759928303&vendorItemId=96001928358&traceid=V0-153-187e465147f6ffcf&requestid=20261213184849497014819379&token=31850C%7CMIXED&pt=0&slot=4",
+      "collected_at": "2026-12-13T18:48:49+09:00"
     },
     {
       "id": "deal-006",
-      "item_id": "29009402264",
+      "item_id": "23742803694",
       "category": "시즌·인기 특가",
-      "title": "HanilMedical 탄소열선 고급 전기요 HL-S220, 텍스처패턴, 싱글(100 x 180 cm)",
-      "sale_price": 32810,
+      "title": "HanilMedical 탄소열선 고급 전기요 HL-D205(25)",
+      "sale_price": 27900,
       "unit_price_text": "",
       "spec_summary": "탄소열선",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://img2c.coupangcdn.com/image/retail/images/120373740897962-4a57b275-a527-4022-bb3b-a1e107aacea9.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9698043094&itemId=29009402264&vendorItemId=95937560775&traceid=V0-153-9cacace85b1fdf08&clickBeacon=e3c2a5e0-f67f-11f1-8612-d448b16c74f2%7E3&requestid=20261213080056699077024663&token=31850C%7CMIXED&pt=1&slot=4",
-      "collected_at": "2026-12-13T08:00:54+09:00"
+      "image_url": "https://image14.coupangcdn.com/image/retail/images/213045621520415-179662fb-0af6-47d8-8b45-f87ce362a55b.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9150828084&itemId=23742803694&vendorItemId=70964612078&traceid=V0-153-f97adfce32a80899&requestid=20261213184850335249085853&token=31850C%7CMIXED&pt=0&slot=6",
+      "collected_at": "2026-12-13T18:48:49+09:00"
     },
     {
       "id": "deal-007",
@@ -99,9 +99,9 @@ window.DEALS_DATA = {
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://image12.coupangcdn.com/image/retail/images/119453090079539-087e1c6e-1952-4850-88fe-651d3b6a038c.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9670451408&itemId=27014813784&vendorItemId=93983447578&traceid=V0-153-8846e86e0c9b47df&requestid=20261213080057666230362117&token=31850C%7CMIXED&pt=0&slot=5",
-      "collected_at": "2026-12-13T08:00:54+09:00"
+      "image_url": "https://image13.coupangcdn.com/image/retail/images/119453090079539-087e1c6e-1952-4850-88fe-651d3b6a038c.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9670451408&itemId=27014813784&vendorItemId=93983447578&traceid=V0-153-8846e86e0c9b47df&requestid=20261213184850957132279649&token=31850C%7CMIXED&pt=0&slot=5",
+      "collected_at": "2026-12-13T18:48:49+09:00"
     },
     {
       "id": "deal-008",
@@ -113,23 +113,23 @@ window.DEALS_DATA = {
       "spec_summary": "5W",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://img3c.coupangcdn.com/image/vendor_inventory/image_audit/prod/785bdbc3-57b3-48f0-b503-574ac514f0a0_fixing_v2.png",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8837584954&itemId=25754589341&vendorItemId=94740842592&traceid=V0-153-a86d93053566ff42&clickBeacon=e4f70730-f67f-11f1-95f6-1b580d616749%7E3&requestid=20261213080058705054575532&token=31850C%7CMIXED&pt=1&slot=4",
-      "collected_at": "2026-12-13T08:00:54+09:00"
+      "image_url": "https://img1a.coupangcdn.com/image/vendor_inventory/image_audit/prod/785bdbc3-57b3-48f0-b503-574ac514f0a0_fixing_v2.png",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8837584954&itemId=25754589341&vendorItemId=94740842592&traceid=V0-153-a86d93053566ff42&clickBeacon=67113380-f6da-11f1-8e3c-184c2e30b591%7E3&requestid=20261213184851666190706029&token=31850C%7CMIXED&pt=1&slot=3",
+      "collected_at": "2026-12-13T18:48:49+09:00"
     },
     {
       "id": "deal-009",
-      "item_id": "24495587357",
+      "item_id": "27623848954",
       "category": "생활·육아·펫",
-      "title": "리벤스 스페셜 민트 유아물티슈 캡형",
-      "sale_price": 6280,
+      "title": "블루나 본 퓨어 저자극 물티슈 캡형",
+      "sale_price": 7080,
       "unit_price_text": "",
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://img4c.coupangcdn.com/image/retail/images/57981005599190-5c554438-02cf-4676-adf1-2918762f1c76.png",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8466035436&itemId=24495587357&vendorItemId=91508759715&traceid=V0-113-8a7557ea3fee4f11&pt=0&slot=3",
-      "collected_at": "2026-12-13T08:00:54+09:00"
+      "image_url": "https://image7.coupangcdn.com/image/retail/images/2147625288740083-e84f1ec9-b27b-44a7-80f3-505294b79453.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9320256369&itemId=27623848954&vendorItemId=94586776590&traceid=V0-113-f229860d401386f6&pt=0&slot=2",
+      "collected_at": "2026-12-13T18:48:49+09:00"
     },
     {
       "id": "deal-010",
@@ -141,9 +141,9 @@ window.DEALS_DATA = {
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://img3a.coupangcdn.com/image/retail/images/238446864521076-cfff6bc5-8d70-4fd3-86b0-6c1dcf0e3e68.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8274844249&itemId=23851579760&vendorItemId=90874965380&traceid=V0-113-ca1d2eadfdb415fa&pt=0&slot=12",
-      "collected_at": "2026-12-13T08:00:54+09:00"
+      "image_url": "https://image4.coupangcdn.com/image/retail/images/238446864521076-cfff6bc5-8d70-4fd3-86b0-6c1dcf0e3e68.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8274844249&itemId=23851579760&vendorItemId=90874965380&traceid=V0-113-ca1d2eadfdb415fa&pt=0&slot=20",
+      "collected_at": "2026-12-13T18:48:49+09:00"
     },
     {
       "id": "deal-011",
@@ -155,23 +155,23 @@ window.DEALS_DATA = {
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://img5c.coupangcdn.com/image/retail/images/337280602122349-df246567-ad42-4aa6-b31b-5f3018a51bf5.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9535412530&itemId=28439694546&vendorItemId=95390486098&traceid=V0-113-b6e318658ae7e857&pt=0&slot=3",
-      "collected_at": "2026-12-13T08:00:54+09:00"
+      "image_url": "https://image10.coupangcdn.com/image/retail/images/337280602122349-df246567-ad42-4aa6-b31b-5f3018a51bf5.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9535412530&itemId=28439694546&vendorItemId=95390486098&traceid=V0-113-b6e318658ae7e857&pt=0&slot=4",
+      "collected_at": "2026-12-13T18:48:49+09:00"
     },
     {
       "id": "deal-012",
-      "item_id": "25335924473",
+      "item_id": "18245327535",
       "category": "생활·육아·펫",
-      "title": "JCCOMPANY 소모 배변패드",
-      "sale_price": 5200,
+      "title": "마마쇼 베이직 실속형 배변패드",
+      "sale_price": 8200,
       "unit_price_text": "",
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://img2a.coupangcdn.com/image/vendor_inventory/image_audit/stage/manual/797479006696650-4e21e4f5-bcd3-4dc6-a570-92c4a84c0f09_1750916156712.png",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8728996007&itemId=25335924473&vendorItemId=92330661981&traceid=V0-113-f4451cf2884b62b6&pt=0&slot=4",
-      "collected_at": "2026-12-13T08:00:54+09:00"
+      "image_url": "https://img4a.coupangcdn.com/image/retail/images/5758163043338836-60cae0a5-12f1-4610-98c5-0d2117c1aad9.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=7375457367&itemId=18245327535&vendorItemId=85392164678&traceid=V0-113-cd620f6346ec65e0&pt=0&slot=23",
+      "collected_at": "2026-12-13T18:48:49+09:00"
     }
   ]
 };
