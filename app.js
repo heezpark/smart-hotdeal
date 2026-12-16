@@ -114,6 +114,12 @@
                    </div>`
                 : "";
 
+            const ctaLabel = item.unit_price_text
+                ? "단가 확인 후 쿠팡 판매가 보기"
+                : item.category === "오늘의 골드박스"
+                    ? "오늘의 골드박스 특가 확인"
+                    : "쿠팡 실시간 판매가 확인";
+
             card.innerHTML = `
                 <div class="card-thumb-wrap">
                     <img src="${item.image_url}" alt="${item.title}" class="card-thumb" loading="lazy" onerror="this.src='https://placehold.co/600x400/e2e8f0/475569?text=SMART+HOTDEAL'">
@@ -131,7 +137,7 @@
                     ${specHtml}
                     <div class="card-footer">
                         <a href="${item.affiliate_url}" target="_blank" rel="noopener sponsored" class="cta-btn" data-item-id="${item.item_id || ''}" data-category="${item.category || ''}" data-position="${index + 1}">
-                            <span>쿠팡 실시간 최저가 확인하기</span>
+                            <span>${ctaLabel}</span>
                             <span>👉</span>
                         </a>
                     </div>
