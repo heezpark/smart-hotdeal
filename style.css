@@ -653,6 +653,40 @@ footer {
     border-color: var(--text-main);
 }
 
+/* 카테고리별 FAQ 아코디언 */
+.seo-faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 14px 0 18px;
+}
+
+.seo-faq-item {
+    background: #f8fafc;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 10px 14px;
+}
+
+.seo-faq-q {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--text-main);
+    cursor: pointer;
+    list-style: none;
+}
+
+.seo-faq-q::-webkit-details-marker {
+    display: none;
+}
+
+.seo-faq-a {
+    margin-top: 8px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.55;
+}
+
 /* 6. 푸터 */
 .site-footer {
     background: #0f172a;
@@ -725,10 +759,15 @@ footer {
         padding: 7px 12px;
     }
 
+    .hero-section {
+        padding: 12px 0 6px;
+    }
+
     .hero-card {
         flex-direction: column;
         align-items: stretch;
-        padding: 20px 16px;
+        padding: 14px 14px;
+        gap: 10px;
         max-width: 100%;
         overflow: hidden;
     }
@@ -739,39 +778,49 @@ footer {
     }
 
     .hero-title {
-        font-size: 1.4rem;
+        font-size: 1.25rem;
+        margin-bottom: 6px;
         word-break: keep-all;
     }
 
     .hero-desc {
         word-break: keep-all;
-        font-size: 0.9rem;
+        font-size: 0.84rem;
+        margin-bottom: 10px;
     }
 
     .quick-links-bar {
         width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 6px;
     }
 
     .quick-chip {
         width: 100%;
         justify-content: center;
-        padding: 11px 14px;
+        padding: 9px 8px;
+        font-size: 0.78rem;
     }
 
     .hero-stats {
         width: 100%;
         justify-content: space-between;
-        gap: 8px;
+        gap: 6px;
     }
 
     .stat-box {
         flex: 1;
         min-width: 0;
-        padding: 10px 6px;
+        padding: 7px 4px;
+    }
+
+    .stat-label {
+        font-size: 0.7rem;
     }
 
     .stat-value {
-        font-size: 1.1rem;
+        font-size: 0.98rem;
     }
 
     .controls-wrapper {
