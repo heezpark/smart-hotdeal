@@ -1,65 +1,65 @@
 // 로컬 브라우저(file://) 및 정적 웹서버 모두에서 즉시 로드되도록 동기화된 데이터 파일입니다.
 window.DEALS_DATA = {
-  "updated_at": "2026-12-16",
-  "updated_at_iso": "2026-12-16T23:54:12+09:00",
-  "updated_at_display": "12월 16일 23:54",
+  "updated_at": "2026-12-17",
+  "updated_at_iso": "2026-12-17T08:01:03+09:00",
+  "updated_at_display": "12월 17일 08:01",
   "week_title": "12월 3주차 오늘의 골드박스 & 시즌 특가",
   "items": [
     {
       "id": "deal-001",
-      "item_id": "21184770164",
+      "item_id": "24963749598",
       "category": "오늘의 골드박스",
-      "title": "코카콜라 오리지널",
-      "sale_price": 15900,
+      "title": "뉴케어 올프로틴 고소한맛",
+      "sale_price": 40770,
       "unit_price_text": "",
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://img2c.coupangcdn.com/image/retail/images/89720961368927-a2bc7a57-cb63-4376-b222-56cce7c5c2fd.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9371774&itemId=21184770164&vendorItemId=88377301422&traceid=V0-143-90293e766f4ba76f&pt=0&slot=1",
-      "collected_at": "2026-12-16T23:54:12+09:00"
+      "image_url": "https://img2c.coupangcdn.com/image/retail/images/204879581581266-6bcc48b3-9192-40d5-bab2-8daa2c5b42a6.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8391180879&itemId=24963749598&vendorItemId=91994723799&traceid=V0-143-448691e2b5dbc33a&pt=0&slot=1",
+      "collected_at": "2026-12-17T08:01:03+09:00"
     },
     {
       "id": "deal-002",
-      "item_id": "537550763",
+      "item_id": "29309177007",
       "category": "오늘의 골드박스",
-      "title": "코멧 오리지널 유아용 아기물티슈 캡형",
-      "sale_price": 10890,
+      "title": "HanilMedical 탄소열선 고급 전기요 HL-D205(25)",
+      "sale_price": 28900,
       "unit_price_text": "",
-      "spec_summary": "",
+      "spec_summary": "탄소열선",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://static.coupangcdn.com/image/retail/images/44344613265746-312dd5ae-8844-4536-80c8-4110a24dd8c8.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=188227098&itemId=537550763&vendorItemId=4403776090&traceid=V0-143-91fd29a018dd6edb&pt=0&slot=2",
-      "collected_at": "2026-12-16T23:54:12+09:00"
+      "image_url": "https://img3a.coupangcdn.com/image/retail/images/213106184456189-3078eb08-02fd-42a5-b9d2-5d00d03628c8.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9150828084&itemId=29309177007&vendorItemId=70964612125&traceid=V0-143-f97adfce32a80899&pt=0&slot=2",
+      "collected_at": "2026-12-17T08:01:03+09:00"
     },
     {
       "id": "deal-003",
-      "item_id": "23804197823",
+      "item_id": "28006565589",
       "category": "오늘의 골드박스",
-      "title": "액츠 퍼펙트 실내건조 일반용 프레시 플로럴향 액상세제 본품",
-      "sale_price": 10900,
+      "title": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 일반용 액체세제 리필",
+      "sale_price": 19900,
       "unit_price_text": "",
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://img5c.coupangcdn.com/image/retail/images/57158726844058-5f532d39-0cbe-4379-ac54-9f6c2593b978.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9711973763&itemId=23804197823&vendorItemId=85574305199&traceid=V0-143-758202ceb21ad815&pt=0&slot=3",
-      "collected_at": "2026-12-16T23:54:12+09:00"
+      "image_url": "https://image14.coupangcdn.com/image/retail/images/189aef0f-57fa-4e77-a011-7153b28a28f4828987507822547713.png",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9740284811&itemId=28006565589&vendorItemId=94963996425&traceid=V0-143-46e497a24d1c357e&pt=0&slot=3",
+      "collected_at": "2026-12-17T08:01:03+09:00"
     },
     {
       "id": "deal-004",
-      "item_id": "16918694499",
+      "item_id": "15606441743",
       "category": "오늘의 골드박스",
-      "title": "EZn이지엔 위생 롤백 소형 17cm x 25cm 200매 + 중형 25cm x 35cm 200매 + 대형 30cm x 40cm 200매",
-      "sale_price": 10880,
+      "title": "에이지투웨니스 샤이닝 드롭 에디션 뉴오리지널 에센스 커버 팩트 케이스 + 리필 12.5g x 3p",
+      "sale_price": 29990,
       "unit_price_text": "",
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://image4.coupangcdn.com/image/retail/images/104662598395331-3bd36977-223b-42b5-ad23-059fcc2af9f5.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=6956304173&itemId=16918694499&vendorItemId=84096590204&traceid=V0-143-675a6ca5e560914e&pt=0&slot=5",
-      "collected_at": "2026-12-16T23:54:12+09:00"
+      "image_url": "https://static.coupangcdn.com/image/retail/images/91368308076324-39ac1d80-363b-4f9f-b3a7-710540f60f7f.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9310222939&itemId=15606441743&vendorItemId=70822558367&traceid=V0-143-fdeb939c045344e4&pt=0&slot=5",
+      "collected_at": "2026-12-17T08:01:03+09:00"
     },
     {
       "id": "deal-005",
@@ -71,51 +71,51 @@ window.DEALS_DATA = {
       "spec_summary": "UV 살균",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://image12.coupangcdn.com/image/vendor_inventory/9fc1/39916e5628effdc20c1c40c4aefd393b33530576afcdaf1d7827e5d30565.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9156272560&itemId=29191836649&vendorItemId=96112673922&traceid=V0-153-55b65c60fc7d6fad&clickBeacon=8f531740-f960-11f1-965a-6d10b6b86863%7E3&requestid=20261216235414115137408520&token=31850C%7CMIXED&pt=1&slot=3",
-      "collected_at": "2026-12-16T23:54:12+09:00"
+      "image_url": "https://image4.coupangcdn.com/image/vendor_inventory/9fc1/39916e5628effdc20c1c40c4aefd393b33530576afcdaf1d7827e5d30565.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9156272560&itemId=29191836649&vendorItemId=96112673922&traceid=V0-153-55b65c60fc7d6fad&clickBeacon=91df0160-f9a4-11f1-8cfd-a81de6c89132%7E3&requestid=20261217080104153184118487&token=31850C%7CMIXED&pt=1&slot=3",
+      "collected_at": "2026-12-17T08:01:03+09:00"
     },
     {
       "id": "deal-006",
-      "item_id": "23742803694",
+      "item_id": "29132418043",
       "category": "시즌·인기 특가",
-      "title": "HanilMedical 탄소열선 고급 전기요 HL-D205(25)",
-      "sale_price": 27900,
+      "title": "[27년형 신상품] 한일의료기 탄소열선 프리미엄 전기요 그레이 민들레 더블 2인용,싱글 1인용",
+      "sale_price": 32900,
       "unit_price_text": "",
       "spec_summary": "탄소열선",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://image1.coupangcdn.com/image/retail/images/213045621520415-179662fb-0af6-47d8-8b45-f87ce362a55b.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9150828084&itemId=23742803694&vendorItemId=70964612078&traceid=V0-153-f97adfce32a80899&requestid=20261216235415184216164713&token=31850C%7CMIXED&pt=0&slot=5",
-      "collected_at": "2026-12-16T23:54:12+09:00"
+      "image_url": "https://image13.coupangcdn.com/image/vendor_inventory/485e/efa97aee0d6aa7f12800515a5b63fe7cdb3abf0f58e354ccf94637f9b5b5.png",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9734718643&itemId=29132418043&vendorItemId=96056382702&traceid=V0-153-9af64ac55af7486d&requestid=20261217080105306137404343&token=31850C%7CMIXED&tcsa-1&pt=1&slot=6",
+      "collected_at": "2026-12-17T08:01:03+09:00"
     },
     {
       "id": "deal-007",
-      "item_id": "23696778220",
+      "item_id": "27014813784",
       "category": "시즌·인기 특가",
-      "title": "인라이프 국내 제조 포켓형 아이 프렌즈 핫팩 60g, 30개",
-      "sale_price": 8800,
+      "title": "코멧 포켓형 손난로 핫팩 100g",
+      "sale_price": 8490,
       "unit_price_text": "",
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://static.coupangcdn.com/image/retail/images/5795199331517-69dbd3f0-5eec-45fb-abd1-67b988b26ab6.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=7217658918&itemId=23696778220&vendorItemId=90721872474&traceid=V0-153-5c95ad40cf55bd35&clickBeacon=90755020-f960-11f1-bf71-cfc9e5e1952b%7E3&requestid=20261216235416015135548658&token=31850C%7CMIXED&pt=1&slot=4",
-      "collected_at": "2026-12-16T23:54:12+09:00"
+      "image_url": "https://img2c.coupangcdn.com/image/retail/images/119453090079539-087e1c6e-1952-4850-88fe-651d3b6a038c.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9670451408&itemId=27014813784&vendorItemId=93983447578&traceid=V0-153-8846e86e0c9b47df&requestid=20261217080106110298365403&token=31850C%7CMIXED&pt=0&slot=3",
+      "collected_at": "2026-12-17T08:01:03+09:00"
     },
     {
       "id": "deal-008",
-      "item_id": "27317432776",
+      "item_id": "29294132279",
       "category": "시즌·인기 특가",
-      "title": "스마텍 미니 맥세이프 보조배터리 10000mAh + C타입 to C타입 스트랩 케이블 세트, 옐로우, STPB-MFB100",
-      "sale_price": 22250,
+      "title": "RUMOOR 맥세이프 보조배터리 10000mAh 무선 보조배터리 고속충전 PD QC3.0 C타입",
+      "sale_price": 19900,
       "unit_price_text": "",
       "spec_summary": "10000mAh",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://image8.coupangcdn.com/image/retail/images/2025/12/12/12/8/14eee940-96c0-4a81-966f-190be45abe68.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9238742083&itemId=27317432776&vendorItemId=94283850256&traceid=V0-153-f9e28484a453e49c&clickBeacon=91d49200-f960-11f1-844f-d4cb6500d661%7E3&requestid=20261216235418345073679993&token=31850C%7CMIXED&pt=1&slot=2",
-      "collected_at": "2026-12-16T23:54:12+09:00"
+      "image_url": "https://static.coupangcdn.com/image/vendor_inventory/13fc/ea178171bfbffb214c66f604af4804ea0526582ab6a5354005178ca928e1.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8814785845&itemId=29294132279&vendorItemId=96458871678&traceid=V0-153-b7ae6a6c26c5eada&requestid=20261217080106890109521286&token=31850C%7CMIXED&pt=0&slot=5",
+      "collected_at": "2026-12-17T08:01:03+09:00"
     },
     {
       "id": "deal-009",
@@ -128,8 +128,8 @@ window.DEALS_DATA = {
       "is_rocket": true,
       "is_free_shipping": false,
       "image_url": "https://image13.coupangcdn.com/image/retail/images/57981005599190-5c554438-02cf-4676-adf1-2918762f1c76.png",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8466035436&itemId=24495587357&vendorItemId=91508759715&traceid=V0-113-8a7557ea3fee4f11&pt=0&slot=4",
-      "collected_at": "2026-12-16T23:54:12+09:00"
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8466035436&itemId=24495587357&vendorItemId=91508759715&traceid=V0-113-8a7557ea3fee4f11&pt=0&slot=3",
+      "collected_at": "2026-12-17T08:01:03+09:00"
     },
     {
       "id": "deal-010",
@@ -141,37 +141,37 @@ window.DEALS_DATA = {
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://image12.coupangcdn.com/image/retail/images/2025/04/08/10/9/fa263e0e-27b9-49c3-97b3-59c8e98673d6.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8702605046&itemId=25272272764&vendorItemId=92267985864&traceid=V0-113-ee347b97eee0fd3b&pt=0&slot=14",
-      "collected_at": "2026-12-16T23:54:12+09:00"
+      "image_url": "https://img1a.coupangcdn.com/image/retail/images/2025/04/08/10/9/fa263e0e-27b9-49c3-97b3-59c8e98673d6.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8702605046&itemId=25272272764&vendorItemId=92267985864&traceid=V0-113-ee347b97eee0fd3b&pt=0&slot=15",
+      "collected_at": "2026-12-17T08:01:03+09:00"
     },
     {
       "id": "deal-011",
-      "item_id": "350832708",
+      "item_id": "28439694546",
       "category": "생활·육아·펫",
-      "title": "오즈맘 유아동용 캐릭터 가제 손수건 10p 세트",
-      "sale_price": 6440,
-      "unit_price_text": "1개당 약 644원",
-      "spec_summary": "",
-      "is_rocket": true,
-      "is_free_shipping": false,
-      "image_url": "https://img5a.coupangcdn.com/image/retail/images/2018/08/02/17/3/d02e0bbd-4604-4870-a5f8-a4f9fc4ebcb9.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=117235005&itemId=350832708&vendorItemId=3855251040&traceid=V0-113-05f42b25740d56b7&pt=0&slot=14",
-      "collected_at": "2026-12-16T23:54:12+09:00"
-    },
-    {
-      "id": "deal-012",
-      "item_id": "18245327535",
-      "category": "생활·육아·펫",
-      "title": "마마쇼 베이직 실속형 배변패드",
-      "sale_price": 8200,
+      "title": "네이쳐러브메레 일회용 아기턱받이",
+      "sale_price": 4400,
       "unit_price_text": "",
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://img1a.coupangcdn.com/image/retail/images/5758163043338836-60cae0a5-12f1-4610-98c5-0d2117c1aad9.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=7375457367&itemId=18245327535&vendorItemId=85392164678&traceid=V0-113-cd620f6346ec65e0&pt=0&slot=20",
-      "collected_at": "2026-12-16T23:54:12+09:00"
+      "image_url": "https://image5.coupangcdn.com/image/retail/images/337280602122349-df246567-ad42-4aa6-b31b-5f3018a51bf5.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9535412530&itemId=28439694546&vendorItemId=95390486098&traceid=V0-113-b6e318658ae7e857&pt=0&slot=4",
+      "collected_at": "2026-12-17T08:01:03+09:00"
+    },
+    {
+      "id": "deal-012",
+      "item_id": "25335924473",
+      "category": "생활·육아·펫",
+      "title": "JCCOMPANY 소모 배변패드",
+      "sale_price": 5200,
+      "unit_price_text": "",
+      "spec_summary": "",
+      "is_rocket": true,
+      "is_free_shipping": false,
+      "image_url": "https://image7.coupangcdn.com/image/vendor_inventory/image_audit/stage/manual/797479006696650-4e21e4f5-bcd3-4dc6-a570-92c4a84c0f09_1750916156712.png",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8728996007&itemId=25335924473&vendorItemId=92330661981&traceid=V0-113-f4451cf2884b62b6&pt=0&slot=3",
+      "collected_at": "2026-12-17T08:01:03+09:00"
     }
   ]
 };
