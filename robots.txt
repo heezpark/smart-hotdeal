@@ -4,4 +4,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://heezpark.github.io/smart-hotdeal/sitemap.xml
+Sitemap: https://deals.mytinyworks.com/sitemap.xml

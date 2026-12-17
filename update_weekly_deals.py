@@ -663,7 +663,7 @@ def update_weekly_deals(ci_mode: bool = False, force_publish: bool = False) -> b
         encoding="utf-8",
     )
 
-    live_url = "https://heezpark.github.io/smart-hotdeal/"
+    live_url = "https://deals.mytinyworks.com/"
     if ci_mode or os.getenv("GITHUB_ACTIONS"):
         from seo_builder import build_all_seo_files
         build_all_seo_files()
