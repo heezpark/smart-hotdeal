@@ -204,7 +204,6 @@ def build_json_ld(items: list, page_url: str, page_title: str, updated_at: str) 
                     "name": item.get("title", ""),
                     "image": item.get("image_url", ""),
                     "description": desc_text,
-                    "category": item.get("category", ""),
                     "sku": item.get("item_id") or item.get("id", f"deal-{idx:03d}"),
                     "offers": offer_obj,
                 },
