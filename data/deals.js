@@ -1,8 +1,8 @@
 // 로컬 브라우저(file://) 및 정적 웹서버 모두에서 즉시 로드되도록 동기화된 데이터 파일입니다.
 window.DEALS_DATA = {
   "updated_at": "2026-12-24",
-  "updated_at_iso": "2026-12-24T08:01:16+09:00",
-  "updated_at_display": "12월 24일 08:01",
+  "updated_at_iso": "2026-12-24T11:56:37+09:00",
+  "updated_at_display": "12월 24일 11:56",
   "week_title": "12월 4주차 오늘의 골드박스 & 시즌 특가",
   "items": [
     {
@@ -15,79 +15,79 @@ window.DEALS_DATA = {
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://img4c.coupangcdn.com/image/retail/images/101541717288379-1e216573-e4d2-492f-af77-61c51d2f198b.jpg",
+      "image_url": "https://img5a.coupangcdn.com/image/retail/images/101541717288379-1e216573-e4d2-492f-af77-61c51d2f198b.jpg",
       "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=261192458&itemId=7633145557&vendorItemId=74924265429&traceid=V0-143-5875e3f7a89a609b&pt=0&slot=1",
-      "collected_at": "2026-12-24T08:01:16+09:00"
+      "collected_at": "2026-12-24T11:56:37+09:00"
     },
     {
       "id": "deal-002",
-      "item_id": "6506392990",
+      "item_id": "28744812055",
       "category": "오늘의 골드박스",
-      "title": "곰곰 백명란젓갈",
-      "sale_price": 13390,
+      "title": "2026년형 NICESUN 고온 스팀청소기 1300W 7in1 멀티 스팀클리너 바닥 욕실 주방 살균 청소",
+      "sale_price": 66200,
       "unit_price_text": "",
-      "spec_summary": "",
+      "spec_summary": "1300W",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://img5c.coupangcdn.com/image/retail/images/683478577949074-7ec546b8-aeb6-4bc3-840f-b1cb3990fbea.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=7297193823&itemId=6506392990&vendorItemId=73800690048&traceid=V0-143-baeac2c6df4f74e6&pt=0&slot=5",
-      "collected_at": "2026-12-24T08:01:16+09:00"
+      "image_url": "https://image4.coupangcdn.com/image/vendor_inventory/14c0/9a763b8cd13d471b34c6f224500f435ef762ed169558e218b72049605d4a.png",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9625166204&itemId=28744812055&vendorItemId=95659056340&traceid=V0-143-ebc72a718001e94b&pt=0&slot=2",
+      "collected_at": "2026-12-24T11:56:37+09:00"
     },
     {
       "id": "deal-003",
-      "item_id": "18960159796",
+      "item_id": "20002268493382",
       "category": "오늘의 골드박스",
-      "title": "지도표성경 참돌자반",
-      "sale_price": 14100,
+      "title": "★캐리비안 베이 종일권+에버랜드 종일권",
+      "sale_price": 45000,
       "unit_price_text": "",
       "spec_summary": "",
-      "is_rocket": true,
+      "is_rocket": false,
       "is_free_shipping": false,
-      "image_url": "https://img4a.coupangcdn.com/image/vendor_inventory/2809/c7d50857bcb3aaa153485e03a3cf2e6d450247962ce665b61513825059ac.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=7360003427&itemId=18960159796&vendorItemId=3066534715&traceid=V0-143-20ca6499aa62cc0a&pt=0&slot=6",
-      "collected_at": "2026-12-24T08:01:16+09:00"
+      "image_url": "https://image9.coupangcdn.com/image/travel_reactor/travelSeller/common/A01310517/a8a21119-44ef-4177-a3e9-1b2e281b33ef.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFTDP?lptag=AF6990786&pageKey=10000011612084&vendorItemId=70000323899720&itemId=20002268493382&traceid=V0-143-6bb8dc5c057f0337&pt=0&slot=5",
+      "collected_at": "2026-12-24T11:56:37+09:00"
     },
     {
       "id": "deal-004",
-      "item_id": "18342839342",
+      "item_id": "1015319582",
       "category": "오늘의 골드박스",
-      "title": "미쟝센 퍼펙트 오리지널 헤어 세럼",
-      "sale_price": 16270,
+      "title": "마른파이브 여성용 히트터치 기모 발열내의 세트",
+      "sale_price": 16480,
       "unit_price_text": "",
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://image10.coupangcdn.com/image/retail/images/2916176627518000-a6d44965-5973-4c66-a572-3577c419221c.png",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=7650005374&itemId=18342839342&vendorItemId=85487017269&traceid=V0-143-e2ee9b7f11887fc6&pt=0&slot=7",
-      "collected_at": "2026-12-24T08:01:16+09:00"
+      "image_url": "https://img4c.coupangcdn.com/image/retail/images/87316455202079-a9489383-59f1-414b-be02-c184237dd36f.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=318079991&itemId=1015319582&vendorItemId=5450981981&traceid=V0-143-f7a471a49035543e&pt=0&slot=6",
+      "collected_at": "2026-12-24T11:56:37+09:00"
     },
     {
       "id": "deal-005",
-      "item_id": "29207536706",
+      "item_id": "29513295918",
       "category": "시즌·인기 특가",
-      "title": "포른 UV 살균 올스텐 듀얼 미니 가습기 초음파 무선 사무실 탁상용 700ml, 크림화이트, SURH001",
-      "sale_price": 47800,
+      "title": "MIGA 대용량 초음파 가습기 4L 무소음 무드등 타이머 탁상용 가정용 사무실 가습기",
+      "sale_price": 21900,
       "unit_price_text": "",
-      "spec_summary": "700ml · UV 살균 · 올스텐",
+      "spec_summary": "4L",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://img1a.coupangcdn.com/image/vendor_inventory/ab6e/ea638878e0edec1bd98bc73435c813d315ad92ecf3e32cb2e8e98626e7d8.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9754779968&itemId=29207536706&vendorItemId=96127578958&traceid=V0-153-7725336ee9136146&clickBeacon=c2e4b4f0-ff24-11f1-aa17-925b8764ddfa%7E3&requestid=20261224080117833213887466&token=31850C%7CMIXED&pt=1&slot=4",
-      "collected_at": "2026-12-24T08:01:16+09:00"
+      "image_url": "https://image6.coupangcdn.com/image/vendor_inventory/d450/7bf344caceb9235cae0158fbf7ba07c045ed14b7d5eb01f844a4bc4e223b.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9853192470&itemId=29513295918&vendorItemId=96011351747&traceid=V0-153-d5d2be56e08ffe4d&requestid=20261224115638303172430525&token=31850C%7CMIXED&pt=0&slot=5",
+      "collected_at": "2026-12-24T11:56:37+09:00"
     },
     {
       "id": "deal-006",
-      "item_id": "23742803694",
+      "item_id": "26453177174",
       "category": "시즌·인기 특가",
-      "title": "HanilMedical 탄소열선 고급 전기요 HL-D205(25)",
+      "title": "HanilMedical 탄소열선 전기요 HL-S218, 소프트베이지, 싱글(100 x 180 cm)",
       "sale_price": 27900,
       "unit_price_text": "",
       "spec_summary": "탄소열선",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://image14.coupangcdn.com/image/retail/images/213045621520415-179662fb-0af6-47d8-8b45-f87ce362a55b.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9150828084&itemId=23742803694&vendorItemId=70964612078&traceid=V0-153-f97adfce32a80899&requestid=20261224080118602162526660&token=31850C%7CMIXED&pt=0&slot=5",
-      "collected_at": "2026-12-24T08:01:16+09:00"
+      "image_url": "https://image5.coupangcdn.com/image/rs_quotation_api/tx0q3w6n/d6490fb7f0a04b9db6d67636369ad449.png",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9021777141&itemId=26453177174&vendorItemId=93428592627&traceid=V0-153-7c64fa6db4a4b541&clickBeacon=a3cf63a0-ff45-11f1-9378-72c9c317450f%7E3&requestid=20261224115639044015777377&token=31850C%7CMIXED&pt=1&slot=4",
+      "collected_at": "2026-12-24T11:56:37+09:00"
     },
     {
       "id": "deal-007",
@@ -99,9 +99,9 @@ window.DEALS_DATA = {
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://image13.coupangcdn.com/image/retail/images/119453090079539-087e1c6e-1952-4850-88fe-651d3b6a038c.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9670451408&itemId=27014813784&vendorItemId=93983447578&traceid=V0-153-8846e86e0c9b47df&requestid=20261224080119301213887910&token=31850C%7CMIXED&pt=0&slot=3",
-      "collected_at": "2026-12-24T08:01:16+09:00"
+      "image_url": "https://image10.coupangcdn.com/image/retail/images/119453090079539-087e1c6e-1952-4850-88fe-651d3b6a038c.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9670451408&itemId=27014813784&vendorItemId=93983447578&traceid=V0-153-8846e86e0c9b47df&requestid=20261224115639759274826608&token=31850C%7CMIXED&pt=0&slot=4",
+      "collected_at": "2026-12-24T11:56:37+09:00"
     },
     {
       "id": "deal-008",
@@ -113,9 +113,9 @@ window.DEALS_DATA = {
       "spec_summary": "10000mAh",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://img3a.coupangcdn.com/image/vendor_inventory/bf6d/65873899a13c6eb2bab31f750bfbb8222ce6592b76cb6eefe8cb7c9e9331.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8380526011&itemId=24217577145&vendorItemId=96420906696&traceid=V0-153-6f98a3451838a520&clickBeacon=c46b7c00-ff24-11f1-a2cc-b5533132cb9c%7E3&requestid=20261224080120351097876423&token=31850C%7CMIXED&pt=1&slot=3",
-      "collected_at": "2026-12-24T08:01:16+09:00"
+      "image_url": "https://image6.coupangcdn.com/image/vendor_inventory/bf6d/65873899a13c6eb2bab31f750bfbb8222ce6592b76cb6eefe8cb7c9e9331.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8380526011&itemId=24217577145&vendorItemId=96420906696&traceid=V0-153-6f98a3451838a520&clickBeacon=a4afffa0-ff45-11f1-8fa5-0a5d9d77d515%7E3&requestid=20261224115640460231138702&token=31850C%7CMIXED&pt=1&slot=3",
+      "collected_at": "2026-12-24T11:56:37+09:00"
     },
     {
       "id": "deal-009",
@@ -127,23 +127,23 @@ window.DEALS_DATA = {
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://image11.coupangcdn.com/image/retail/images/2147625288740083-e84f1ec9-b27b-44a7-80f3-505294b79453.jpg",
+      "image_url": "https://image8.coupangcdn.com/image/retail/images/2147625288740083-e84f1ec9-b27b-44a7-80f3-505294b79453.jpg",
       "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9320256369&itemId=27623848954&vendorItemId=94586776590&traceid=V0-113-f229860d401386f6&pt=0&slot=2",
-      "collected_at": "2026-12-24T08:01:16+09:00"
+      "collected_at": "2026-12-24T11:56:37+09:00"
     },
     {
       "id": "deal-010",
-      "item_id": "20249868293",
+      "item_id": "25272272764",
       "category": "생활·육아·펫",
-      "title": "크리넥스 안심 키친타올 120매",
-      "sale_price": 3700,
+      "title": "브론디 알뜰 천연펄프 키친타올",
+      "sale_price": 3890,
       "unit_price_text": "",
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://image3.coupangcdn.com/image/retail/images/1409102308747777-9fd7bb52-7a7b-4ed6-beed-a4a3efb39e86.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8291072955&itemId=20249868293&vendorItemId=3000018202&traceid=V0-113-9ec2df7cf2ed3451&pt=0&slot=16",
-      "collected_at": "2026-12-24T08:01:16+09:00"
+      "image_url": "https://image7.coupangcdn.com/image/retail/images/2025/04/08/10/9/fa263e0e-27b9-49c3-97b3-59c8e98673d6.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8702605046&itemId=25272272764&vendorItemId=92267985864&traceid=V0-113-ee347b97eee0fd3b&pt=0&slot=16",
+      "collected_at": "2026-12-24T11:56:37+09:00"
     },
     {
       "id": "deal-011",
@@ -155,9 +155,9 @@ window.DEALS_DATA = {
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://image7.coupangcdn.com/image/retail/images/337280602122349-df246567-ad42-4aa6-b31b-5f3018a51bf5.jpg",
+      "image_url": "https://image4.coupangcdn.com/image/retail/images/337280602122349-df246567-ad42-4aa6-b31b-5f3018a51bf5.jpg",
       "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9535412530&itemId=28439694546&vendorItemId=95390486098&traceid=V0-113-b6e318658ae7e857&pt=0&slot=4",
-      "collected_at": "2026-12-24T08:01:16+09:00"
+      "collected_at": "2026-12-24T11:56:37+09:00"
     },
     {
       "id": "deal-012",
@@ -169,9 +169,9 @@ window.DEALS_DATA = {
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://img1c.coupangcdn.com/image/vendor_inventory/image_audit/stage/manual/797479006696650-4e21e4f5-bcd3-4dc6-a570-92c4a84c0f09_1750916156712.png",
+      "image_url": "https://img5a.coupangcdn.com/image/vendor_inventory/image_audit/stage/manual/797479006696650-4e21e4f5-bcd3-4dc6-a570-92c4a84c0f09_1750916156712.png",
       "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8728996007&itemId=25335924473&vendorItemId=92330661981&traceid=V0-113-f4451cf2884b62b6&pt=0&slot=5",
-      "collected_at": "2026-12-24T08:01:16+09:00"
+      "collected_at": "2026-12-24T11:56:37+09:00"
     }
   ]
 };
