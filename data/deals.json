@@ -1,64 +1,64 @@
 {
   "updated_at": "2026-12-29",
-  "updated_at_iso": "2026-12-29T08:00:27+09:00",
-  "updated_at_display": "12월 29일 08:00",
+  "updated_at_iso": "2026-12-29T13:26:36+09:00",
+  "updated_at_display": "12월 29일 13:26",
   "week_title": "12월 5주차 오늘의 골드박스 & 시즌 특가",
   "items": [
     {
       "id": "deal-001",
-      "item_id": "816702952",
+      "item_id": "29012415046",
       "category": "오늘의 골드박스",
-      "title": "코멧 순백 3겹 라벤더 바닐라 롤화장지",
-      "sale_price": 11990,
+      "title": "밀레 아동 볼패딩",
+      "sale_price": 35800,
       "unit_price_text": "",
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://image11.coupangcdn.com/image/retail/images/16410130977344-449f81df-4e44-485e-af90-dc92159e4165.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=261192458&itemId=816702952&vendorItemId=5077941266&traceid=V0-143-5875e3f7a89a609b&pt=0&slot=1",
-      "collected_at": "2026-12-29T08:00:27+09:00"
+      "image_url": "https://img1c.coupangcdn.com/image/retail/images/2614208305703-350ac2fa-8b46-4f90-a637-d22766e11af7.png",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9698921190&itemId=29012415046&vendorItemId=95940499016&traceid=V0-143-b10401745a3fa58e&pt=0&slot=1",
+      "collected_at": "2026-12-29T13:26:36+09:00"
     },
     {
       "id": "deal-002",
-      "item_id": "18743957351",
+      "item_id": "25514751802",
       "category": "오늘의 골드박스",
-      "title": "풀무원샘물 무라벨",
-      "sale_price": 13500,
+      "title": "르몽스 먼지없는 알러지케어 차렵이불 세트",
+      "sale_price": 57280,
       "unit_price_text": "",
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://image9.coupangcdn.com/image/retail/images/65619175192380-c9d413ea-25b9-439c-949f-fa721087d86a.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=6239512369&itemId=18743957351&vendorItemId=86494124999&traceid=V0-143-81b232b954af2ed9&pt=0&slot=2",
-      "collected_at": "2026-12-29T08:00:27+09:00"
+      "image_url": "https://image4.coupangcdn.com/image/vendor_inventory/76c7/27a65ab6543bdd11be03cab138db78e1ac21a1aaf17a87a4ebd34c83564c.png",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8771465367&itemId=25514751802&vendorItemId=92507577543&traceid=V0-143-26350f957ef6e2be&pt=0&slot=2",
+      "collected_at": "2026-12-29T13:26:36+09:00"
     },
     {
       "id": "deal-003",
-      "item_id": "21287117540",
+      "item_id": "607040727",
       "category": "오늘의 골드박스",
-      "title": "웰라쥬 리얼 히알루로닉 블루 앰플",
-      "sale_price": 18600,
+      "title": "[비전망] 라비움2층트윈(개인풀불가)",
+      "sale_price": 89000,
       "unit_price_text": "",
       "spec_summary": "",
-      "is_rocket": true,
+      "is_rocket": false,
       "is_free_shipping": false,
-      "image_url": "https://image11.coupangcdn.com/image/retail/images/23109275375806-66e0449b-a752-47ae-af83-e535209617b9.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=6146620481&itemId=21287117540&vendorItemId=79107118397&traceid=V0-143-891a61920c470cf5&pt=0&slot=6",
-      "collected_at": "2026-12-29T08:00:27+09:00"
+      "image_url": "https://image3.coupangcdn.com/image/travel_reactor/travelSeller/hotel/A00146184/4aadced1-c21c-4a45-86f4-195a71bdd355.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFTDP?lptag=AF6990786&pageKey=78474819&vendorItemId=3616903901&itemId=607040727&traceid=V0-143-4eb22fabeb0f8f00&pt=0&slot=4",
+      "collected_at": "2026-12-29T13:26:36+09:00"
     },
     {
       "id": "deal-004",
-      "item_id": "28187772404",
+      "item_id": "28380994258",
       "category": "오늘의 골드박스",
-      "title": "[로켓프레시] 미국산 대패 우삼겹 (냉동)",
-      "sale_price": 16900,
+      "title": "코튼하임 스테인레스 304 프리미엄 칫솔 거치대 헤어라인",
+      "sale_price": 12500,
       "unit_price_text": "",
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://image6.coupangcdn.com/image/rs_quotation_api/eejexcwq/4a84e0dbe5e344b5a0b45b88210c1722.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8675617078&itemId=28187772404&vendorItemId=95142239158&traceid=V0-143-6f274a11ef146413&pt=0&slot=7",
-      "collected_at": "2026-12-29T08:00:27+09:00"
+      "image_url": "https://image14.coupangcdn.com/image/retail/images/2026/05/14/12/0/f2edb0e3-d7ed-40b3-85cb-2114bf2780b8.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9520613550&itemId=28380994258&vendorItemId=95429872270&traceid=V0-143-c82194f4271860ae&pt=0&slot=7",
+      "collected_at": "2026-12-29T13:26:36+09:00"
     },
     {
       "id": "deal-005",
@@ -70,9 +70,9 @@
       "spec_summary": "UV 살균",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://img3c.coupangcdn.com/image/vendor_inventory/ad99/b285ae0b010195cc2d5ec1a5811ccd5538297dc5a12a0e3c294001219a0d.png",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9156272560&itemId=29152671954&vendorItemId=93935084187&traceid=V0-153-55b65c60fc7d6fad&clickBeacon=798f0f20-0312-11f2-bed2-1e2145194475%7E3&requestid=20261229080028505104947463&token=31850C%7CMIXED&pt=1&slot=3",
-      "collected_at": "2026-12-29T08:00:27+09:00"
+      "image_url": "https://image6.coupangcdn.com/image/vendor_inventory/ad99/b285ae0b010195cc2d5ec1a5811ccd5538297dc5a12a0e3c294001219a0d.png",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9156272560&itemId=29152671954&vendorItemId=93935084187&traceid=V0-153-55b65c60fc7d6fad&clickBeacon=09a0cc70-0340-11f2-ba70-d35578500a01%7E3&requestid=20261229132637573121424224&token=31850C%7CMIXED&pt=1&slot=3",
+      "collected_at": "2026-12-29T13:26:36+09:00"
     },
     {
       "id": "deal-006",
@@ -84,23 +84,23 @@
       "spec_summary": "탄소열선",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://image2.coupangcdn.com/image/retail/images/213045621520415-179662fb-0af6-47d8-8b45-f87ce362a55b.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9150828084&itemId=23742803694&vendorItemId=70964612078&traceid=V0-153-f97adfce32a80899&requestid=20261229080029249035779548&token=31850C%7CMIXED&pt=0&slot=5",
-      "collected_at": "2026-12-29T08:00:27+09:00"
+      "image_url": "https://img5a.coupangcdn.com/image/retail/images/213045621520415-179662fb-0af6-47d8-8b45-f87ce362a55b.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9150828084&itemId=23742803694&vendorItemId=70964612078&traceid=V0-153-f97adfce32a80899&requestid=20261229132638312169767488&token=31850C%7CMIXED&pt=0&slot=5",
+      "collected_at": "2026-12-29T13:26:36+09:00"
     },
     {
       "id": "deal-007",
       "item_id": "27014813784",
       "category": "시즌·인기 특가",
       "title": "코멧 포켓형 손난로 핫팩 100g",
-      "sale_price": 7990,
+      "sale_price": 8090,
       "unit_price_text": "",
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://img3c.coupangcdn.com/image/retail/images/119453090079539-087e1c6e-1952-4850-88fe-651d3b6a038c.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9670451408&itemId=27014813784&vendorItemId=93983447578&traceid=V0-153-8846e86e0c9b47df&requestid=20261229080030012310490542&token=31850C%7CMIXED&pt=0&slot=5",
-      "collected_at": "2026-12-29T08:00:27+09:00"
+      "image_url": "https://image5.coupangcdn.com/image/retail/images/119453090079539-087e1c6e-1952-4850-88fe-651d3b6a038c.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9670451408&itemId=27014813784&vendorItemId=93983447578&traceid=V0-153-8846e86e0c9b47df&requestid=20261229132638945068940237&token=31850C%7CMIXED&pt=0&slot=5",
+      "collected_at": "2026-12-29T13:26:36+09:00"
     },
     {
       "id": "deal-008",
@@ -112,9 +112,9 @@
       "spec_summary": "10000mAh",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://image3.coupangcdn.com/image/retail/images/7430516524895-241156a4-19ff-45ca-b322-2ab629c49cb9.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9225749750&itemId=27266551946&vendorItemId=94233324852&traceid=V0-153-359a9f12bb7e84f2&clickBeacon=7afaad10-0312-11f2-ba06-5c0cf75319d7%7E3&requestid=20261229080030921178994319&token=31850C%7CMIXED&pt=1&slot=4",
-      "collected_at": "2026-12-29T08:00:27+09:00"
+      "image_url": "https://img1c.coupangcdn.com/image/retail/images/7430516524895-241156a4-19ff-45ca-b322-2ab629c49cb9.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9225749750&itemId=27266551946&vendorItemId=94233324852&traceid=V0-153-359a9f12bb7e84f2&clickBeacon=0ae1b0e0-0340-11f2-b7b6-67e1beac37d8%7E3&requestid=20261229132639647128459317&token=31850C%7CMIXED&pt=1&slot=1",
+      "collected_at": "2026-12-29T13:26:36+09:00"
     },
     {
       "id": "deal-009",
@@ -126,9 +126,9 @@
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://img1c.coupangcdn.com/image/retail/images/57981005599190-5c554438-02cf-4676-adf1-2918762f1c76.png",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8466035436&itemId=24495587357&vendorItemId=91508759715&traceid=V0-113-8a7557ea3fee4f11&pt=0&slot=3",
-      "collected_at": "2026-12-29T08:00:27+09:00"
+      "image_url": "https://image8.coupangcdn.com/image/retail/images/57981005599190-5c554438-02cf-4676-adf1-2918762f1c76.png",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8466035436&itemId=24495587357&vendorItemId=91508759715&traceid=V0-113-8a7557ea3fee4f11&pt=0&slot=5",
+      "collected_at": "2026-12-29T13:26:36+09:00"
     },
     {
       "id": "deal-010",
@@ -140,9 +140,9 @@
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://image2.coupangcdn.com/image/retail/images/1409102308747777-9fd7bb52-7a7b-4ed6-beed-a4a3efb39e86.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8291072955&itemId=20249868293&vendorItemId=3000018202&traceid=V0-113-9ec2df7cf2ed3451&pt=0&slot=6",
-      "collected_at": "2026-12-29T08:00:27+09:00"
+      "image_url": "https://image7.coupangcdn.com/image/retail/images/1409102308747777-9fd7bb52-7a7b-4ed6-beed-a4a3efb39e86.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8291072955&itemId=20249868293&vendorItemId=3000018202&traceid=V0-113-9ec2df7cf2ed3451&pt=0&slot=5",
+      "collected_at": "2026-12-29T13:26:36+09:00"
     },
     {
       "id": "deal-011",
@@ -154,9 +154,9 @@
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://static.coupangcdn.com/image/retail/images/337280602122349-df246567-ad42-4aa6-b31b-5f3018a51bf5.jpg",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9535412530&itemId=28439694546&vendorItemId=95390486098&traceid=V0-113-b6e318658ae7e857&pt=0&slot=3",
-      "collected_at": "2026-12-29T08:00:27+09:00"
+      "image_url": "https://img3a.coupangcdn.com/image/retail/images/337280602122349-df246567-ad42-4aa6-b31b-5f3018a51bf5.jpg",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=9535412530&itemId=28439694546&vendorItemId=95390486098&traceid=V0-113-b6e318658ae7e857&pt=0&slot=4",
+      "collected_at": "2026-12-29T13:26:36+09:00"
     },
     {
       "id": "deal-012",
@@ -168,9 +168,9 @@
       "spec_summary": "",
       "is_rocket": true,
       "is_free_shipping": false,
-      "image_url": "https://image1.coupangcdn.com/image/vendor_inventory/image_audit/stage/manual/797479006696650-4e21e4f5-bcd3-4dc6-a570-92c4a84c0f09_1750916156712.png",
-      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8728996007&itemId=25335924473&vendorItemId=92330661981&traceid=V0-113-f4451cf2884b62b6&pt=0&slot=5",
-      "collected_at": "2026-12-29T08:00:27+09:00"
+      "image_url": "https://img4a.coupangcdn.com/image/vendor_inventory/image_audit/stage/manual/797479006696650-4e21e4f5-bcd3-4dc6-a570-92c4a84c0f09_1750916156712.png",
+      "affiliate_url": "https://link.coupang.com/re/AFFSDP?lptag=AF6990786&pageKey=8728996007&itemId=25335924473&vendorItemId=92330661981&traceid=V0-113-f4451cf2884b62b6&pt=0&slot=8",
+      "collected_at": "2026-12-29T13:26:36+09:00"
     }
   ]
 }
